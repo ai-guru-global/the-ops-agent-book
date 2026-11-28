@@ -1,0 +1,16 @@
+什么是无影 AgentBay（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentbay/product-overview/what-is-eds-agentbay
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt（旧 wuying-workspace URL 重定向至此页）
+页面 lastModifiedTime: 2026-11-16（UTC 毫秒 1794798720000）
+
+逐字摘录：
+"无影 AgentBay 是面向 AI Agent 的云端执行环境服务。"
+"AgentBay 把这些软件运行环境放在云端，以会话（Session）的形式按需交付，Agent 通过 SDK 或 MCP 接入后即可直接调用。"
+"AgentBay 将环境准备、隔离运行与弹性调度做成云端服务：按需创建、任务结束即释放"
+环境：云电脑（Windows/Linux、VPC 隔离、独立镜像、网络控制与应用白名单）、代码空间、云手机、浏览器（Playwright/Puppeteer）。
+"每个会话在独立的沙箱中运行，资源与数据完全隔离"
+"采用企业级安全容器方案，权限严格隔离，对本地环境零侵入。提供沙箱进程黑白名单与执行检测，支持细粒度的权限控制，以及跨平台的数据持久化与状态连续性。"
+"内置 ToolUseAgent，用于完成各类工具的智能调度，本身包含大模型能力，这也是使用 AgentBay 时会产生 Credits 费用的原因。"
+
+注：本页未给出托管区域清单、数据驻留承诺或完整导出/删除条款。

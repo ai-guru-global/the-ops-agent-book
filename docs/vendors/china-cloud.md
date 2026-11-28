@@ -53,8 +53,8 @@ flowchart TB
 | --- | --- | --- | --- | --- |
 | **官方 Agent 服务目录**（ALI-01） | 独立/内嵌 Agent 导航 | 数据库、计算、安全、网络、运维等 | 官方目录入口存在；历史数量不作为当前事实，本轮未重新计数 | SRC-ALI-CATALOG-001 |
 | **AgentRun**（ALI-02、ALI-04） | Agent 运行时/基础设施 | 通用 | 官方文档描述 Serverless Runtime、模型治理、Sandbox、MCP/Function Call、凭证、OpenTelemetry Trace 与 Token 成本归因；Computer/Mobile Use 明示为规划方向 | SRC-ALI-AGENTRUN-001 |
-| **Agent Sandbox**（ALI-03） | 执行隔离 | 通用 | 官方帮助中心定义为安全隔离执行环境，提供代码执行、进程运行、文件操作、网络访问和状态管理；其他兼容性未核实 | SRC-ALI-SANDBOX-001 |
-| **AgentBay**（ALI-05） | 执行隔离 | 通用 | 官方产品页描述 Browser、Computer、Code、Mobile 四类环境及 SDK/MCP/ASP 访问；页面宣称部署于 Singapore | SRC-ALI-AGENTBAY-001 |
+| **Agent Sandbox**（ALI-03） | 执行隔离 | 通用 | 官方文档确认 VM 级隔离、E2B/Kubernetes API 兼容、代码/浏览器/桌面/移动沙箱；按量计费与极速版/容器版地域清单齐全 | SRC-ALI-SANDBOX-001；SRC-ALI-SANDBOX-OVERVIEW-001；SRC-ALI-SANDBOX-BILLING-001；SRC-ALI-SANDBOX-REGIONS-001 |
+| **AgentBay**（ALI-05） | 执行隔离 | 通用 | 官方文档确认云电脑/代码空间/云手机/浏览器、独立沙箱隔离、SDK/MCP 接入与状态连续性；Basic/Pro/Ultra + 后付费，上海默认与新加坡网关 | SRC-ALI-AGENTBAY-001；SRC-ALI-AGENTBAY-OVERVIEW-001；SRC-ALI-AGENTBAY-BILLING-001；SRC-ALI-AGENTBAY-ENDPOINTS-001；SRC-ALI-AGENTBAY-PRICING-20260518-001 |
 | **AgentScope**（ALI-06） | 开源框架 | 多 Agent | 项目 README 描述 Agent Service、TeamPipeline 委派与 ModelRouterMiddleware；Realtime voice/SOP 标为 Experimental，不写成 GA | COM-AGENTSCOPE-001 |
 | **百炼 / Model Studio**（ALI-14） | Agent 平台 | 通用 | 官方价格页证实模型服务按量计费与部分地域条目；安全文档确认默认防护免费自动启用、高级防护含 7 项策略与风险审计；完整 Agent 平台驻留与退出需按合同另核 | SRC-ALI-MODELSTUDIO-PRICING-001；SRC-ALI-AGENT-SECURITY-BILLING-001 |
 | **Qoder Cloud Agents**（ALI-15） | 托管运行时 | 长任务/异步 | 官方计费文档支持个人 Credits 预付费、企业资源包及模型/沙箱按用量扣减；导出、删除与驻留未核实 | SRC-QODER-CLOUDAGENTS-BILLING-001 |
@@ -133,8 +133,8 @@ flowchart TB
 | --- | --- | --- | --- | --- | --- | --- |
 | ALI-01 官方目录 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | ALI-02、ALI-04 AgentRun | 未核实 | 未核实；页面出现 `cn-hangzhou` 链接，不等于区域清单 | 未核实 | 文档描述缩容到 0、浅休眠计费；具体价格/超额未核实 | 文档宣称 VPC/IDC、PrivateLink、核心数据私有化；具体配置与承诺未核实 | 未核实 |
-| ALI-03 Agent Sandbox | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
-| ALI-05 AgentBay | 未核实 | 产品页宣称部署于 Singapore；完整区域未核实 | 页面显示 Basic package 与积分试用；正式计费单位未核实 | 新用户 100 points coupon；最低消费/超额未核实 | 未核实 | 未核实 |
+| ALI-03 Agent Sandbox | 官方商业产品；极速版/容器版在售 | 极速版 10 区域；容器版公共云 29 区域（另列上海金融云与华北政务云）；创建后不可更换地域 | 按量秒级；内地 Economy/Default/Performance vCPU 0.060/0.078/0.120 元/小时、内存 0.030/0.039/0.060；海外对应 0.08/0.12/0.18 与 0.04/0.06/0.09；磁盘 0.0021/0.001672 元/GiB/小时 | 活跃/浅休眠享 15GiB 磁盘免费；深休眠/快照无免费额度；自定义模板预热自 2026-11-15 起收费；欠费可能自动停止 | 未核实 | 销毁永久终止并释放 vCPU/内存/存储、停止实例费；全量导出与合同退出未核实 |
+| ALI-05 AgentBay | 官方商业产品；Basic/Pro/Ultra + 后付费 | SDK 网关：上海（默认）、新加坡；切换新加坡需国际站 API Key | Basic 免费；Pro 999 元/月、Ultra 1499 元/月；后付费 CPU 0.12 元/核/小时、内存 0.05 元/GB/小时、Credits 0.05 元/Credit、高级带宽 0.8 元/GB、超额存储 0.0002 元/GiB/小时 | 并发 10/200/200，Ultra 扩容 10 元/并发/月；包内额度耗尽自动后付费；欠费停用 API Key/会话/镜像 | 未核实 | 会话用完释放；欠费降级 Basic 后镜像保留 3 个月再删除；全量导出与退出未核实 |
 | ALI-06 AgentScope |  Experimental 功能不视为 GA；项目整体商业状态未核实 | 不适用/未核实 | 项目 README 称 Apache-2.0；服务条款另核 | 不适用/未核实 | 不适用/未核实 | 代码许可与可迁移性须按仓库版本另核 |
 | CN-HW-01 MindOps | 官方发布页；整体 GA 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | CN-HW-02 AEI | 2026 官方白皮书；商业产品状态未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |

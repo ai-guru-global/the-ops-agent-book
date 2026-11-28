@@ -1,0 +1,19 @@
+AgentBay 计价调整公告（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentbay/product-overview/agentbay-pricing-adjustment-announcement
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-11-27（UTC 毫秒 1795764090000）
+
+生效时间（逐字）：
+"本次计价调整将于 2026 年 5 月 18 日 00:00（北京时间，UTC+8）正式生效。"
+
+CPU（逐字表值）：原 0.2 元/核/小时 → 新 0.12 元/核/小时，降幅 40%；Memory 维持 0.05 元/GB/小时。
+官方示例：4C8G 会话单价 1.2 → 0.72 元/小时；720 小时月费 864 → 518.4 元。
+
+Credits（逐字）：
+"引入 Credits 作为统一的模型消耗计费单位，替代原有的输入/输出 Token 的分别计费模式。"
+"Credits 统一计费：0.05 元/Credit"
+"Credits 仅用于大模型 Token 消耗的计量和扣费，不包含计算资源（CPU/Memory）、存储（Context）或网络（带宽）费用。"
+Browser Use：16.8/134.4；Mobile Use：11.2/89.6 Credits/百万 Token（输入/输出）。
+
+影响：存量按量付费 CPU 自动切新价；Token 用量按等效 Credits 迁移；权益包用户包内权益不变。

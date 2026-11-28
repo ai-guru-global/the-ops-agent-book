@@ -32,18 +32,116 @@ sources:
   type: official_doc
   accessed_at: '2026-11-24'
   review_by: '2027-02-22'
-  notes: 帮助中心入口；仅核验隔离执行环境定义与版本入口，商业条款未核实。
+  notes: 帮助中心入口；商业条款另见 SRC-ALI-SANDBOX-BILLING-001、区域见 SRC-ALI-SANDBOX-REGIONS-001、隔离与生命周期见 SRC-ALI-SANDBOX-OVERVIEW-001。
   claims:
   - ALI-03
+- source_id: SRC-ALI-SANDBOX-BILLING-001
+  title: Agent Sandbox 计费概述
+  url: https://help.aliyun.com/zh/agent-sandbox/product-overview/billing-overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方计费页：按量秒级、每小时出账；内地 Economy/Default/Performance vCPU 0.060/0.078/0.120 元/小时、内存 0.030/0.039/0.060，海外对应 0.08/0.12/0.18 与 0.04/0.06/0.09；活跃/浅休眠 15GiB 磁盘免费，深休眠/快照无免费额度；自定义模板预热自 2026-11-15 起收费；销毁释放全部资源并停费；欠费可能自动停止。
+  claims:
+  - ALI-03
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-SANDBOX-BILLING-001.txt
+    sha256: e5d5e73badcf6a683a3695b7ddf78f2536f87b137bab5add40be6d4ac07609a8
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-SANDBOX-REGIONS-001
+  title: Agent Sandbox 开服地域
+  url: https://help.aliyun.com/zh/agent-sandbox/product-overview/open-service-area
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方区域页：极速版 10 区域；容器版公共云 29 区域（另列上海金融云与华北政务云）；资源创建后不能更换地域。区域清单不构成驻留承诺。
+  claims:
+  - ALI-03
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-SANDBOX-REGIONS-001.txt
+    sha256: 8026ab43c53ff3ba757220e011fe7c3927d72fb4c36ef79654faf070f17a7c3e
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-SANDBOX-OVERVIEW-001
+  title: 什么是 Agent Sandbox
+  url: https://help.aliyun.com/zh/agent-sandbox/product-overview/agent-sandbox-overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方产品页：VM 级多维隔离、安全组与 L4/L7 网络策略、E2B 与 Kubernetes API 兼容；代码/浏览器/桌面/移动沙箱；支持休眠恢复、Checkpoint/Restore 与批量克隆，任务完成释放资源。
+  claims:
+  - ALI-03
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-SANDBOX-OVERVIEW-001.txt
+    sha256: 6139356a821d33150145f419cbeaf6180ce7f3c393cb2788e7858bab83784152
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-ALI-AGENTBAY-001
   title: 无影 AgentBay
   url: https://www.alibabacloud.com/en/product/agentbay
   type: official_doc
   accessed_at: '2026-11-24'
   review_by: '2027-02-22'
-  notes: 官方产品页；能力与 Singapore 部署为厂商页面声明，不是独立生产验证。
+  notes: 官方产品页；商业条款、区域与生命周期另见本组 AgentBay 官方文档来源。
   claims:
   - ALI-05
+- source_id: SRC-ALI-AGENTBAY-BILLING-001
+  title: 无影 AgentBay 计费说明
+  url: https://help.aliyun.com/zh/agentbay/product-overview/agentbay-billing-instructions
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方计费页：Basic 免费、Pro 999 元/月、Ultra 1499 元/月；并发 10/200/200，Ultra 扩容 10 元/并发/月；后付费 CPU 0.12 元/核/小时、内存 0.05、Credits 0.05、高级带宽 0.8 元/GB、超额存储 0.0002 元/GiB/小时；欠费停用 API Key/会话/镜像，降级 Basic 后镜像保留 3 个月。重要：同页计费示例仍用 CPU 0.2 旧价，与价格表及调价公告冲突，未采用示例旧价。
+  claims:
+  - ALI-05
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTBAY-BILLING-001.txt
+    sha256: 5c8ea3ecb32431d6d9a92a2d7ead06cce77663ec2bd0002599628ec4f3d6dc7d
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTBAY-OVERVIEW-001
+  title: 什么是无影 AgentBay
+  url: https://help.aliyun.com/zh/agentbay/product-overview/what-is-eds-agentbay
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方产品页：云电脑/代码空间/云手机/浏览器四类环境；独立沙箱资源与数据隔离、企业级安全容器、进程黑白名单、SDK/MCP 接入、数据持久化与状态连续性；内置 ToolUseAgent 产生 Credits。
+  claims:
+  - ALI-05
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTBAY-OVERVIEW-001.txt
+    sha256: 9e934605882ebd31189ae472ac89ea631eb645deef9b3d8ac37ebafd88f0e054
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTBAY-ENDPOINTS-001
+  title: AgentBay Advanced configuration — endpoint regions
+  url: https://help.aliyun.com/en/agentbay/developer-reference/advanced-configuration
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方 SDK 配置：默认中国上海网关 wuyingai.cn-shanghai.aliyuncs.com，新加坡 wuyingai.ap-southeast-1.aliyuncs.com；切换新加坡需使用国际站生成的 API Key。仅证明接入区域，不证明工作负载/数据驻留。
+  claims:
+  - ALI-05
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTBAY-ENDPOINTS-001.txt
+    sha256: 51fab4926fed2979f60f83c95677d5e8c5c0ba7dd85e69008175b3172817a0f5
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTBAY-PRICING-20260518-001
+  title: AgentBay 计价调整公告（2026-05-18 生效）
+  url: https://help.aliyun.com/zh/agentbay/product-overview/agentbay-pricing-adjustment-announcement
+  type: official_release
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方公告：2026-05-18 起 CPU 目录价 0.2→0.12 元/核/小时（-40%），内存维持 0.05；模型消耗从 Token 切换为 Credits 0.05 元/Credit；4C8G 会话 1.2→0.72 元/小时；存量自动切价，权益包不变。
+  claims:
+  - ALI-05
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTBAY-PRICING-20260518-001.txt
+    sha256: f443c04d273d0c4bec54a427a8f81125d65b39aad3986113f25a84c0661631bd
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: COM-AGENTSCOPE-001
   title: AgentScope GitHub repository
   url: https://github.com/agentscope-ai/agentscope

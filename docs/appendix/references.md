@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 229 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 236 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -37,6 +37,10 @@ content_status: "reviewed"
 | PUB-ALI-SUMMIT-001 | [2026 阿里云峰会 Agent Native 产品报道](https://culture.ifeng.com/c/8tPjCX8bdEh) | public_report / ALI-09、ALI-10、ALI-11、ALI-16 | 2026-11-12 | 待存 / 仅入口 |
 | SRC-ALI-AGENT-SECURITY-BILLING-001 | [Security Billing (Alibaba Cloud Model Studio Agent security advanced protection)](https://help.aliyun.com/en/model-studio/security/billing) | official_doc / ALI-14 | 2026-11-27 | 已存 `reports/sources/snapshots/SRC-ALI-AGENT-SECURITY-BILLING-001.txt` |
 | SRC-ALI-AGENTBAY-001 | [无影 AgentBay](https://www.alibabacloud.com/en/product/agentbay) | official_doc / ALI-05 | 2026-11-24 | 待存 / 仅入口 |
+| SRC-ALI-AGENTBAY-BILLING-001 | [无影 AgentBay 计费说明](https://help.aliyun.com/zh/agentbay/product-overview/agentbay-billing-instructions) | official_doc / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-BILLING-001.txt` |
+| SRC-ALI-AGENTBAY-ENDPOINTS-001 | [AgentBay Advanced configuration — endpoint regions](https://help.aliyun.com/en/agentbay/developer-reference/advanced-configuration) | official_doc / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-ENDPOINTS-001.txt` |
+| SRC-ALI-AGENTBAY-OVERVIEW-001 | [什么是无影 AgentBay](https://help.aliyun.com/zh/agentbay/product-overview/what-is-eds-agentbay) | official_doc / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-OVERVIEW-001.txt` |
+| SRC-ALI-AGENTBAY-PRICING-20260518-001 | [AgentBay 计价调整公告（2026-05-18 生效）](https://help.aliyun.com/zh/agentbay/product-overview/agentbay-pricing-adjustment-announcement) | official_release / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-PRICING-20260518-001.txt` |
 | SRC-ALI-AGENTICOS-001 | [Alibaba Cloud Linux 4 Agentic Edition 产品概览](https://help.aliyun.com/zh/alinux/agentic-os) | official_doc / ALI-17 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-001.txt` |
 | SRC-ALI-AGENTRUN-001 | [AgentRun 是什么](https://help.aliyun.com/zh/agentrun/what-is-agentrun) | official_doc / ALI-02、ALI-04 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTRUN-001.txt` |
 | SRC-ALI-CATALOG-001 | [阿里云 Agent 服务目录](https://agentcatalog.aliyun.com/) | official_doc / ALI-01 | 2026-11-12 | 待存 / 仅入口 |
@@ -45,6 +49,9 @@ content_status: "reviewed"
 | SRC-ALI-QODER-CN-BILLING-001 | [Qoder CN 计费说明](https://help.aliyun.com/zh/lingma/billing-description) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODER-CN-BILLING-001.txt` |
 | SRC-ALI-QODERWORK-CN-001 | [QoderWork CN 下载与迁移说明](https://qoder.com.cn/download) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODERWORK-CN-001.txt` |
 | SRC-ALI-SANDBOX-001 | [智能体沙箱 Agent Sandbox](https://help.aliyun.com/zh/agent-sandbox/) | official_doc / ALI-03 | 2026-11-24 | 待存 / 仅入口 |
+| SRC-ALI-SANDBOX-BILLING-001 | [Agent Sandbox 计费概述](https://help.aliyun.com/zh/agent-sandbox/product-overview/billing-overview) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-BILLING-001.txt` |
+| SRC-ALI-SANDBOX-OVERVIEW-001 | [什么是 Agent Sandbox](https://help.aliyun.com/zh/agent-sandbox/product-overview/agent-sandbox-overview) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-OVERVIEW-001.txt` |
+| SRC-ALI-SANDBOX-REGIONS-001 | [Agent Sandbox 开服地域](https://help.aliyun.com/zh/agent-sandbox/product-overview/open-service-area) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-REGIONS-001.txt` |
 | SRC-QODER-CLOUDAGENTS-BILLING-001 | [Qoder Cloud Agents 计费](https://docs.qoder.com/zh/cloud-agents/billing) | official_doc / ALI-15 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-QODER-CLOUDAGENTS-BILLING-001.txt` |
 
 ### 全球云厂商

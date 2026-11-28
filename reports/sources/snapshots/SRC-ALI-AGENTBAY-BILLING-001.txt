@@ -1,0 +1,24 @@
+无影 AgentBay 计费说明（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentbay/product-overview/agentbay-billing-instructions
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-06-24（UTC 毫秒 1782301645000）
+
+计费模式（逐字）：
+"无影 AgentBay 采用基础权益包、订阅权益包与后付费相结合的计费模式"
+Basic：免费基础功能；Pro：999 元/月；Ultra：1499 元/月；Pro/Ultra 按月订阅，包内额度优先消耗，超出自动转后付费。
+
+权益包额度（逐字表值）：
+Basic/Pro/Ultra 会话并发上限分别 10/200/200；Ultra 可扩容，10 元/并发/月；基础带宽均 10Mbps 入方向、无 SLA；存储赠送分别 100GiB/1TiB/1TiB；Pro/Ultra 支持自定义镜像（50 个、同时启用 5 个）；GetLink 需企业实名认证。
+
+后付费目录价（逐字表值）：
+CPU 0.12 元/核/小时，秒级；内存 0.05 元/GB/小时，秒级。
+Credits 0.05 元/Credit，仅用于大模型 Token 消耗，不含 CPU/Memory、Context 存储或带宽。
+Browser Use Agent：输入 16.8、输出 134.4 Credits/百万 Token；Mobile Use Agent：输入 11.2、输出 89.6。
+高级带宽 0.8 元/GB（入方向，提供 SLA）；存储超出权益包 0.0002 元/GiB/小时，按实际使用量。
+
+欠费与降级（逐字要点）：
+欠费后无法创建 API Key/会话/镜像，已有 API Key 与镜像标记欠费并停用，交付组一天后释放，超额存储与并发配置不可用。
+Pro/Ultra 因欠费失效后降级 Basic：自定义镜像立即失效，镜像文件保留 3 个月，未续费到期删除；存储额度从 1TiB 降为 100GiB，超出部分后付费。
+
+重要不一致：本页“计费示例”的 CPU 公式仍用 0.2 元/核/小时，与同页价格表及 2026-05-18 调价公告的 0.12 元/核/小时冲突；本书记录价格表/公告值并标注示例疑似陈旧，不采用示例旧价。

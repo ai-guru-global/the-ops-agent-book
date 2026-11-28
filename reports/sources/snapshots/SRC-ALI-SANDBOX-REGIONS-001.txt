@@ -1,0 +1,18 @@
+Agent Sandbox 开服地域（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agent-sandbox/product-overview/open-service-area
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-10-30（UTC 毫秒 1793356839000）
+
+逐字：
+"地域是指物理的数据中心，资源创建成功后不能更换地域。"
+"Agent Sandbox 提供极速版和容器版，两者支持的地域不同。"
+
+极速版（10）：
+华北2（北京）cn-beijing、华北6（乌兰察布）cn-wulanchabu、华东2（上海）cn-shanghai、华东1（杭州）cn-hangzhou、华南1（深圳）cn-shenzhen、中国香港 cn-hongkong、新加坡 ap-southeast-1、马来西亚（柔佛州）ap-southeast-8、美国（弗吉尼亚）us-east-1、美国（硅谷）us-west-1。
+
+容器版公共云（29）：
+cn-hangzhou、cn-shanghai、cn-qingdao、cn-beijing、cn-huhehaote、cn-wulanchabu、cn-shenzhen、cn-heyuan、cn-guangzhou、cn-chengdu、cn-hongkong、ap-northeast-1、ap-northeast-2、ap-southeast-1、ap-southeast-3、ap-southeast-5、ap-southeast-6、ap-southeast-7、ap-southeast-8、us-east-1、us-west-1、us-southeast-1、eu-central-1、eu-west-1、eu-west-2、na-south-1、sa-east-1、me-east-1、me-central-1（沙特利雅得，合作伙伴运营）。
+金融云：cn-shanghai-finance-1；政务云：cn-north-2-gov-1。
+
+注：地域可用性以文档/控制台为准；本页是区域清单，不构成数据驻留承诺。

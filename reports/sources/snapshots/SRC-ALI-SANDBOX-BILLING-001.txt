@@ -1,0 +1,30 @@
+Agent Sandbox 计费概述（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agent-sandbox/product-overview/billing-overview
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-10-30（UTC 毫秒 1793268709000）
+
+计费方式（逐字）：
+"Agent Sandbox 支持按量付费"
+"计费粒度：秒级计费，不足 1 秒按 1 秒计算。"
+"出账周期：每小时出账一次。"
+
+中国站目录价（逐字表值）：
+中国内地：Economy vCPU 0.060 元/小时、内存 0.030 元/GiB/小时；Default vCPU 0.078、内存 0.039；Performance vCPU 0.120、内存 0.060；磁盘统一 0.0021 元/GiB/小时。
+中国香港及海外：Economy vCPU 0.08、内存 0.04；Default vCPU 0.12、内存 0.06；Performance vCPU 0.18、内存 0.09；磁盘 0.001672 元/GiB/小时。
+QoS：Economy/Default 支持极速版与容器版；Performance 仅极速版。
+
+状态计费（逐字要点）：
+活跃：vCPU+内存+磁盘，磁盘享 15 GiB 免费额度，磁盘用量=max(0, 磁盘规格-15) GiB。
+深休眠：不收 vCPU/内存，仅按（内存规格+磁盘规格）×磁盘单价×时长，无 15 GiB 免费额度。
+浅休眠：仅极速版，不收 vCPU，收内存+磁盘，享 15 GiB 免费额度。
+快照保存：仅磁盘，无免费额度。
+销毁：永久终止，vCPU/内存/存储全部释放，不再产生实例费用。
+
+模板预热（逐字）：
+"自北京时间 2026 年 11 月 15 日 00:00 起，自定义模板开始收取预热费用，官方模板默认不收取预热费用。"
+"预热费用 = 预热数据容量（GiB）× 磁盘单价 × 时长（小时）。磁盘单价：中国内地 0.0021 元/GiB/小时，中国香港及海外 0.001672 元/GiB/小时。"
+LRU 淘汰后不再计费。
+
+欠费：每小时出账，余额不足发通知；欠费后实例可能自动停止。建议主动销毁并设超时。
+注：未声明最低消费或承诺用量；其他云产品资源另计。

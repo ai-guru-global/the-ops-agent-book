@@ -1,0 +1,16 @@
+什么是 Agent Sandbox（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agent-sandbox/product-overview/agent-sandbox-overview
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-09-15
+
+逐字摘录：
+"Agent Sandbox 是面向 AI Agent 的安全隔离执行环境，为 Agent 提供代码执行、进程运行、文件操作、网络访问和状态管理能力。"
+"每个沙箱运行在独立的 VM 环境中，提供计算、网络、存储和权限的多维隔离"
+"产品支持安全组及 L4/L7 网络策略等多级网络管控，并可通过身份和凭据管理能力访问阿里云服务、模型服务和外部 API"
+"Agent Sandbox 兼容 E2B（开源 Agent 沙箱 SDK），并提供 Kubernetes API"
+沙箱形态：代码、浏览器、桌面、移动；不同地域/接入方式/产品阶段支持形态不同。
+极速版：全托管、API-first、兼容 E2B SDK；容器版：Kubernetes API + Sandbox CRD 声明式管理。
+生命周期：按需创建，任务完成后释放；支持休眠/恢复、Checkpoint/Restore 与批量克隆。
+
+注：本页证明商业产品与隔离能力，不给出数据驻留或完整导出承诺。
