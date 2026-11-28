@@ -1,0 +1,13 @@
+AgentTeams 产品概述（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentteams/magic-console-product-overview
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-06-08（UTC 毫秒 1780887492000）
+
+逐字摘录：
+"AgentTeams 是面向企业的多智能体治理与协作平台，支持在统一的控制台中创建和管理 AI Worker。通过 AgentTeams，可以接入多个 AI 模型供应商、集成外部工具（MCP 服务），并对 AI Worker 的运行状态进行实时监控。"
+"AgentTeams 支持多成员、多角色的团队协作和权限管理"
+核心功能：实例管理（资源隔离边界）、Worker 管理、模型管理、团队协作、MCP 服务、监控仪表盘（用量/模型调用/Token 趋势）、Worker 模板。
+应用场景：数字员工（IDP/审计/成本归属）、Agent Team 服务化（RBAC、权限隔离、独立配额计费）、SaaS 多租户隔离与独立计量、存量异构 Agent 纳管。
+支持地域：华东1（杭州）cn-hangzhou、华北2（北京）cn-beijing、新加坡 ap-southeast-1。
+状态补充：官方文档树已提供“AgentTeams 迁移至 AgentCore”指南，AgentTeams 作为独立产品已进入迁移路径。

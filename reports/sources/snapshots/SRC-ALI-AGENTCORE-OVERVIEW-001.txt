@@ -1,0 +1,13 @@
+AgentCore Overview（阿里云官方文档）
+URL: https://help.aliyun.com/en/agentcore/agentcore-product-overview
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-11-27（UTC 毫秒 1795766939000）
+
+逐字摘录：
+"AgentCore is an agent building and governance platform provided by Alibaba Cloud. With three capabilities — building and running, collaboration and governance, and observability and evaluation — it covers the full lifecycle of Agents."
+"AgentCore allows connecting multiple AI model providers, integrating external tools (MCP services), and monitoring the running status of Agents in real time. AgentCore supports multi-member, multi-role team collaboration and permission management"
+核心功能：Agent 管理、模板、模型连接、Skill 管理、MCP 工具、凭证集中管理、Team 协作、钉钉/微信/飞书账号集成。
+支持区域：cn-hangzhou、cn-beijing、cn-shanghai、cn-shenzhen、ap-southeast-1。
+依赖产品：CMS、PrivateLink、SchedulerX3，均按各自规则独立计费，不在 AgentCore 免费范围内。
+场景：数字员工、智能客服、会话式数据分析、AI 编程助手（Token 可归因/管控/审计）。

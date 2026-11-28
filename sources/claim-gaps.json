@@ -269,17 +269,14 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
-        "PUB-ALI-SUMMIT-001"
+        "PUB-ALI-SUMMIT-001",
+        "SRC-ALI-AGENTLOOP-BILLING-001",
+        "SRC-ALI-AGENTLOOP-REGIONS-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
         "data_residency",
-        "export_exit",
-        "licensing_pricing",
-        "minimum_overage",
-        "other",
-        "region",
-        "status"
+        "export_exit"
       ]
     },
     {
@@ -300,11 +297,16 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
-        "PUB-ALI-SUMMIT-001"
+        "PUB-ALI-SUMMIT-001",
+        "SRC-ALI-AGENTTEAMS-OVERVIEW-001",
+        "SRC-ALI-AGENTTEAMS-BILLING-001",
+        "SRC-ALI-AGENTTEAMS-MIGRATE-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
-        "other"
+        "data_residency",
+        "export_exit",
+        "minimum_overage"
       ]
     },
     {
@@ -325,11 +327,15 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
-        "PUB-ALI-SUMMIT-001"
+        "PUB-ALI-SUMMIT-001",
+        "SRC-ALI-AGENTTEAMS-MIGRATE-001",
+        "SRC-ALI-AGENTCORE-OVERVIEW-001",
+        "SRC-ALI-AGENTCORE-BILLING-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
-        "other"
+        "data_residency",
+        "export_exit"
       ]
     },
     {
@@ -3994,13 +4000,13 @@
       "P2": 17
     },
     "unverified_field_counts": {
-      "status": 81,
-      "region": 100,
-      "licensing_pricing": 71,
+      "status": 80,
+      "region": 99,
+      "licensing_pricing": 70,
       "minimum_overage": 115,
-      "data_residency": 93,
-      "export_exit": 119,
-      "other": 47
+      "data_residency": 95,
+      "export_exit": 121,
+      "other": 44
     }
   },
   "field_definitions": {

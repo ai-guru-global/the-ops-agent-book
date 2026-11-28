@@ -5,7 +5,7 @@
 - P1：116
 - P2：17
 - 已绑定至少一个来源：133
-- 未核实字段计数：626
+- 未核实字段计数：624
 
 本摘要由 `scripts/generate-claim-gap-summary.mjs` 从 [claim-gaps.json](../../sources/claim-gaps.json) 生成；字段计数按 claim 计，同一 claim 的同一字段只计一次。完整记录与 closure rule 以机器可读注册表为准。
 
@@ -13,20 +13,19 @@
 
 | 字段 | 含义 | claim 数 |
 | --- | --- | ---: |
-| status | 产品/能力状态 | 81 |
-| region | 区域与可用性 | 100 |
-| licensing_pricing | 许可与计费单位 | 71 |
+| status | 产品/能力状态 | 80 |
+| region | 区域与可用性 | 99 |
+| licensing_pricing | 许可与计费单位 | 70 |
 | minimum_overage | 最低消费与超额 | 115 |
-| data_residency | 数据驻留与保留 | 93 |
-| export_exit | 导出、退出与删除 | 119 |
-| other | 其他未核实字段 | 47 |
+| data_residency | 数据驻留与保留 | 95 |
+| export_exit | 导出、退出与删除 | 121 |
+| other | 其他未核实字段 | 44 |
 
 ## 缺口最多的 25 个 claim
 
 | claim | 产品 | 优先级 | 未核实字段 | 来源数 |
 | --- | --- | --- | --- | ---: |
 | ALI-01 | 千问办公 / AgentOne | P2 | data_residency, export_exit, licensing_pricing, minimum_overage, other, region, status | 1 |
-| ALI-09 | AgentLoop、AgentTeams、AgentCore | P2 | data_residency, export_exit, licensing_pricing, minimum_overage, other, region, status | 1 |
 | ALI-15 | Qoder Cloud Agents | P2 | data_residency, export_exit, licensing_pricing, minimum_overage, other, region, status | 1 |
 | ALI-16 | STAROps | P2 | data_residency, export_exit, licensing_pricing, minimum_overage, other, region, status | 1 |
 | CN-BD-01 | 产业智能体操作系统 | P1 | data_residency, export_exit, licensing_pricing, minimum_overage, other, region, status | 1 |
@@ -50,3 +49,4 @@
 | ALI-07 | ALI-07 Qwen-Agent | P1 | data_residency, export_exit, licensing_pricing, minimum_overage, region, status | 1 |
 | ALI-08 | ALI-08 Spring AI Alibaba | P1 | data_residency, export_exit, licensing_pricing, minimum_overage, region, status | 1 |
 | ALI-17 | Agentic OS | P2 | data_residency, export_exit, minimum_overage, other, region, status | 1 |
+| CN-BD-03 | 百度搭子 | P1 | data_residency, export_exit, licensing_pricing, minimum_overage, region, status | 1 |

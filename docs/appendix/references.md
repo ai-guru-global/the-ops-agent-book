@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 236 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 243 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -41,8 +41,15 @@ content_status: "reviewed"
 | SRC-ALI-AGENTBAY-ENDPOINTS-001 | [AgentBay Advanced configuration — endpoint regions](https://help.aliyun.com/en/agentbay/developer-reference/advanced-configuration) | official_doc / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-ENDPOINTS-001.txt` |
 | SRC-ALI-AGENTBAY-OVERVIEW-001 | [什么是无影 AgentBay](https://help.aliyun.com/zh/agentbay/product-overview/what-is-eds-agentbay) | official_doc / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-OVERVIEW-001.txt` |
 | SRC-ALI-AGENTBAY-PRICING-20260518-001 | [AgentBay 计价调整公告（2026-05-18 生效）](https://help.aliyun.com/zh/agentbay/product-overview/agentbay-pricing-adjustment-announcement) | official_release / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-PRICING-20260518-001.txt` |
+| SRC-ALI-AGENTCORE-BILLING-001 | [AgentCore Billing](https://help.aliyun.com/en/agentcore/agentcore-billing-instructions) | official_doc / ALI-11 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTCORE-BILLING-001.txt` |
+| SRC-ALI-AGENTCORE-OVERVIEW-001 | [AgentCore Overview](https://help.aliyun.com/en/agentcore/agentcore-product-overview) | official_doc / ALI-11 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTCORE-OVERVIEW-001.txt` |
 | SRC-ALI-AGENTICOS-001 | [Alibaba Cloud Linux 4 Agentic Edition 产品概览](https://help.aliyun.com/zh/alinux/agentic-os) | official_doc / ALI-17 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-001.txt` |
+| SRC-ALI-AGENTLOOP-BILLING-001 | [AgentLoop 计费说明](https://help.aliyun.com/zh/agentloop/product-overview/agentloop-billing-overview) | official_doc / ALI-09 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTLOOP-BILLING-001.txt` |
+| SRC-ALI-AGENTLOOP-REGIONS-001 | [AgentLoop 开服地域](https://help.aliyun.com/document_detail/3041139.html) | official_doc / ALI-09 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTLOOP-REGIONS-001.txt` |
 | SRC-ALI-AGENTRUN-001 | [AgentRun 是什么](https://help.aliyun.com/zh/agentrun/what-is-agentrun) | official_doc / ALI-02、ALI-04 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTRUN-001.txt` |
+| SRC-ALI-AGENTTEAMS-BILLING-001 | [AgentTeams 费用说明](https://help.aliyun.com/zh/agentteams/billings-of-agentteams) | official_doc / ALI-10 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTTEAMS-BILLING-001.txt` |
+| SRC-ALI-AGENTTEAMS-MIGRATE-001 | [AgentTeams 迁移至 AgentCore](https://help.aliyun.com/zh/agentcore/agentteams-has-been-migrated-to-agentcore) | official_doc / ALI-10、ALI-11 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTTEAMS-MIGRATE-001.txt` |
+| SRC-ALI-AGENTTEAMS-OVERVIEW-001 | [AgentTeams 产品概述](https://help.aliyun.com/zh/agentteams/magic-console-product-overview) | official_doc / ALI-10 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTTEAMS-OVERVIEW-001.txt` |
 | SRC-ALI-CATALOG-001 | [阿里云 Agent 服务目录](https://agentcatalog.aliyun.com/) | official_doc / ALI-01 | 2026-11-12 | 待存 / 仅入口 |
 | SRC-ALI-MODELSTUDIO-PRICING-001 | [大模型服务平台百炼 Model Studio 模型价格](https://help.aliyun.com/zh/model-studio/model-pricing) | official_doc / ALI-14 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-MODELSTUDIO-PRICING-001.txt` |
 | SRC-ALI-QODER-CN-001 | [Qoder CN 系列](https://help.aliyun.com/zh/lingma/) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODER-CN-001.txt` |

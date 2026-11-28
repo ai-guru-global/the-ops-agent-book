@@ -1,0 +1,21 @@
+AgentCore Billing（阿里云官方文档）
+URL: https://help.aliyun.com/en/agentcore/agentcore-billing-instructions
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-11-12（UTC 毫秒 1794454204000）
+
+计费方式（逐字）：
+"AgentCore uses the pay-as-you-go billing method"
+月费 = Compute CU + Gateway CU + Storage CU + 可选专用协作管控面 + Internet data transfer。
+
+上海参考价（逐字表值）：Compute CU ¥0.0000694/CU；Gateway CU ¥0.0000015/CU；Storage CU ¥0.00025/CU；专用协作管控面 ¥3/小时；Internet data transfer ¥0.8/GB（CDT）。
+Compute CU：1 vCPU×1 秒 = 1 CU；1 GB 内存×1 秒 = 0.5 CU。
+Gateway CU：一次请求 = 1 CU；长连接每 30 秒计 1 次（2 分钟=4，10 分钟=20）。
+Storage CU：1 GB 存储 1 小时 = 1 CU。
+
+区域价（逐字表值）：
+北京/杭州/上海/深圳：Compute 0.0000694、Gateway 0.0000015、Storage 0.00025、协作管控面 3 元/小时。
+新加坡：Compute 0.0001、Gateway 0.0000015、Storage 0.00028、协作管控面 4 元/小时。
+中国香港：Compute 0.0001、Gateway 0.0000015、Storage 0.00028、协作管控面 4.5 元/小时。
+
+注：文档未声明最低消费或承诺用量；其他依赖云产品另计。官方目录中“协作管控面限免说明”页面当前返回 404，搜索摘要显示该活动已于 2026-10-18 结束；因正文不可取，未把限免当作现行权利，按价格表记录。

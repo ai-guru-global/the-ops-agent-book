@@ -23,7 +23,7 @@ content_status: "reviewed"
 | **Agent 运行时/基础设施** | 让 Agent 跑起来、隔离、观测 | AgentRun（ALI-02）、Agent Sandbox（ALI-03）、AgentBay（ALI-05） | 承载长任务、沙箱、弹性与执行边界 | SRC-ALI-AGENTRUN-001、SRC-ALI-SANDBOX-001、SRC-ALI-AGENTBAY-001 |
 | **Agent 开发框架** | 用代码构建 Agent/多 Agent | AgentScope（ALI-06）、Spring AI Alibaba（ALI-08）、Qwen-Agent（ALI-07） | 自建、深度集成、可控编排 | COM-AGENTSCOPE-001、COM-SPRING-AI-ALIBABA-001、COM-QWEN-AGENT-001 |
 | **Agent 开发/低代码平台** | 可视化/低代码构建 Agent、RAG、工具 | 百炼 / Model Studio（ALI-14） | 快速验证标准场景 | 模型计费与 Agent 安全防护有官方文档；完整运维场景需 POC |
-| **Agent 治理/观测/协作** | 多 Agent 治理、可观测、评估优化 | AgentLoop、AgentTeams、AgentCore（ALI-09–11，公开报道）；STAROps（ALI-16，公开报道） | 具体能力未核实，不能据此认定生产可用 | PUB-ALI-SUMMIT-001 |
+| **Agent 治理/观测/协作** | 多 Agent 治理、可观测、评估优化 | AgentLoop、AgentTeams、AgentCore（ALI-09–11，官方文档）；STAROps（ALI-16，公开报道） | 前三者已有官方能力/计费/区域文档；STAROps 仍为报道线索 | 官方来源 + PUB-ALI-SUMMIT-001 |
 
 ## 产品清单
 
@@ -38,9 +38,9 @@ content_status: "reviewed"
 | **AgentScope**（ALI-06） | 开源框架 | 项目 README 描述 Agent Service、TeamPipeline 委派与 ModelRouterMiddleware；voice/SOP 为 Experimental | 自建多 Agent；项目“production-ready”自述不是独立生产验证 | community / COM-AGENTSCOPE-001 |
 | **Qoder Cloud Agents**（ALI-15） | 托管运行时 | 能力与状态未核实 | 长任务/异步运维（场景建议） | 未核实 |
 | **百炼 / Model Studio**（ALI-14） | 开发平台 | 官方文档确认模型服务与 Agent 安全默认/高级防护（身份签发、内容安全、供应链扫描、凭证隔离、会话治理、高级策略与风险审计） | 标准运维流程、知识库问答（场景建议） | official_doc / SRC-ALI-MODELSTUDIO-PRICING-001；SRC-ALI-AGENT-SECURITY-BILLING-001 |
-| **AgentLoop**（ALI-09） | 观测/评估 | 公开报道称其面向 Agent 观测/评估；具体能力未核实 | Trace、评测、持续优化（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
-| **AgentTeams**（ALI-10） | 多 Agent 协作/治理 | 公开报道口径；具体能力未核实 | 多 Agent 事故指挥、跨域协作（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
-| **AgentCore**（ALI-11） | 构建/治理平台 | 公开报道口径；具体能力未核实 | 构建、治理、观测（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
+| **AgentLoop**（ALI-09） | 观测/评估 | 官方文档确认 Agent 观测、评估、实验、审计、记忆库/经验库与优化任务；按量计费与 7 区域清单齐全 | Trace、评测、持续优化 | official_doc / SRC-ALI-AGENTLOOP-BILLING-001；SRC-ALI-AGENTLOOP-REGIONS-001 |
+| **AgentTeams**（ALI-10） | 多 Agent 协作/治理 | 官方文档确认 AI Worker 统一管理、多模型/MCP、团队权限与监控；公测免费但 9 项依赖另计，已提供迁移至 AgentCore 指南 | 多 Agent 事故指挥、跨域协作；按迁移范围评估 | official_doc / SRC-ALI-AGENTTEAMS-OVERVIEW-001；SRC-ALI-AGENTTEAMS-BILLING-001；SRC-ALI-AGENTTEAMS-MIGRATE-001 |
+| **AgentCore**（ALI-11） | 构建/治理平台 | 官方文档确认构建运行、协作治理、可观测评估全生命周期；模型/Skill/MCP/凭证/Team 管理；按 CU 计费与 5 区域清单 | 构建、治理、观测；依赖产品另计 | official_doc / SRC-ALI-AGENTCORE-OVERVIEW-001；SRC-ALI-AGENTCORE-BILLING-001；SRC-ALI-AGENTTEAMS-MIGRATE-001 |
 | **Agentic OS**（ALI-17） | Agent-first OS | 能力与状态未核实 | 主机级运维 Agent、系统诊断（场景建议） | 未核实 |
 | **STAROps**（ALI-16） | 运维平台 | 公开报道称其为全域智能运维平台；具体能力未核实 | 运维数据、流程、场景承载（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
 | **Spring AI Alibaba**（ALI-08） | Java 框架 | 项目站点描述 Agent Framework、Graph、Studio、Admin | Java 生态的运维 Agent 集成 | community / COM-SPRING-AI-ALIBABA-001 |
@@ -78,7 +78,10 @@ content_status: "reviewed"
 | ALI-06 AgentScope | Experimental 功能不视为 GA；整体商业状态未核实 | 不适用/未核实 | README 称 Apache-2.0；服务条款另核 | 不适用/未核实 | 不适用/未核实 | 按具体仓库版本与许可证另核 |
 | ALI-08 Spring AI Alibaba | 未核实 | 不适用/未核实 | 许可证未核实 | 不适用/未核实 | 不适用/未核实 | 未核实 |
 | ALI-07 Qwen-Agent | 未核实；本地 Python executor 仅限本地测试 | 不适用/未核实 | 许可证未核实 | 不适用/未核实 | 不适用/未核实 | 未核实 |
-| ALI-09–11、ALI-15–18 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| ALI-09 AgentLoop | 官方商业服务；按量付费 | 杭州/上海/北京/张家口/深圳/香港/新加坡 7 区域；创建后不可换地域 | AI 积分 0.01 元/积分；存储 0.00004 元/条/天；执行 0.001 元/次 | 新用户 31 天免费包：10000 积分、31000 条/天、2000 次，到期清零；用完后按量 | 未核实 | 未核实 |
+| ALI-10 AgentTeams | 公测免费；已提供迁移至 AgentCore 指南 | 杭州/北京/新加坡 | 产品公测免费；OSS/ACS/CMS/AI 网关/AI Registry/PrivateLink/SchedulerX3/ACS Sandbox/SLS 共 9 项依赖独立计费 | 最低消费/超额未核实 | 未核实 | 控制面资源可迁移；运行时数据/记忆/产物/历史会话与用量排除；完整退出未核实 |
+| ALI-11 AgentCore | 官方商业平台；按量付费 | 杭州/北京/上海/深圳/新加坡 | 上海 Compute CU 0.0000694 元、Gateway 0.0000015 元、Storage 0.00025 元；协作管控面 3 元/小时；互联网传输 0.8 元/GB；新加坡/香港价格更高 | 按量付费，无公开最低消费；协作管控面可选；CMS/PrivateLink/SchedulerX3 依赖另计 | 未核实 | AT→AC 控制面迁移；运行时数据/记忆/产物/历史排除；完整退出未核实 |
+| ALI-15–18 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | ALI-14 百炼 / Model Studio | 官方文档；安全高级防护截至 2026-09 限时免费，正式计费前至少提前 1 个月通知 | 模型价格页列北京/新加坡/弗吉尼亚等条目；完整区域清单未核实 | Agent 安全高级防护正式计费后 ¥0.42/运行席位·小时 + 超额 ¥0.0015/Credit；默认防护免费 | 每席位每日独立 300 Credits、24 小时有效不结转；超额按实际用量 | 未核实 | 未核实 |
 
 ## 选型建议

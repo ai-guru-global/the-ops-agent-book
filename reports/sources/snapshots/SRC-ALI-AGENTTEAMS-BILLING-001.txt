@@ -1,0 +1,14 @@
+AgentTeams 费用说明（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentteams/billings-of-agentteams
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-07-13（UTC 毫秒 1783928335000）
+
+逐字摘录：
+"AgentTeams 当前处于公测阶段，产品本身免费。"
+"创建实例时会跳转至售卖页，但当前无需支付费用。"
+"以上共 9 个依赖产品均按各自的计费规则独立计费，不包含在 AgentTeams 的免费范围内。"
+9 个依赖产品：OSS、ACS、CMS、AI 网关、AI Registry、PrivateLink、SchedulerX3、ACS Sandbox、SLS。
+可选费用：Worker 公网访问（SNAT）时新建 NAT 网关需同时选择/新建 EIP，均独立计费；使用已有 NAT 网关不额外产生购买费但仍需关联 EIP；无需公网可跳过。
+SLS 项目数达配额上限会导致实例创建暂停，需释放项目或提配额后重试。
+注：依赖产品各自的最低价/超额规则未在本页给出。

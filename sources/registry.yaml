@@ -182,6 +182,105 @@ sources:
   - ALI-10
   - ALI-11
   - ALI-16
+- source_id: SRC-ALI-AGENTLOOP-BILLING-001
+  title: AgentLoop 计费说明
+  url: https://help.aliyun.com/zh/agentloop/product-overview/agentloop-billing-overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方计费页：按量付费、按天结算；AI 积分 0.01 元/积分、数据集存储 0.00004 元/条/天、执行 0.001 元/次；新用户 31 天免费包（10000 积分/31000 条每天/2000 次）到期清零；ARMS/SLS 依赖另计，MSE Agent 资产公测暂不计费。
+  claims:
+  - ALI-09
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTLOOP-BILLING-001.txt
+    sha256: e4712c63602b5a0bd6848f87137f150815f76fb03751aa760c068681b2ba1d81
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTLOOP-REGIONS-001
+  title: AgentLoop 开服地域
+  url: https://help.aliyun.com/document_detail/3041139.html
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方区域页：杭州/上海/北京/张家口/深圳/香港/新加坡 7 区域；AgentSpace 创建后不能更换地域。
+  claims:
+  - ALI-09
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTLOOP-REGIONS-001.txt
+    sha256: 51cd83314f9644829cafe85603ac8f38574ce9436748545ae68d71c65e78fa20
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTTEAMS-OVERVIEW-001
+  title: AgentTeams 产品概述
+  url: https://help.aliyun.com/zh/agentteams/magic-console-product-overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方概述：企业级多智能体治理与协作平台，统一管理 AI Worker、多模型供应商、MCP、团队权限与监控；支持杭州/北京/新加坡；文档树已提供迁移至 AgentCore 指南。
+  claims:
+  - ALI-10
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTTEAMS-OVERVIEW-001.txt
+    sha256: 5f8d5c248e81a454e626103f258e147b65efdfab8a27a4d9aa8537cfc996b2d3
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTTEAMS-BILLING-001
+  title: AgentTeams 费用说明
+  url: https://help.aliyun.com/zh/agentteams/billings-of-agentteams
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方费用页：AgentTeams 公测期间产品免费，但 OSS/ACS/CMS/AI 网关/AI Registry/PrivateLink/SchedulerX3/ACS Sandbox/SLS 共 9 项依赖独立计费；Worker 公网 SNAT 的 NAT/EIP 为可选独立费用。
+  claims:
+  - ALI-10
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTTEAMS-BILLING-001.txt
+    sha256: d59772893a5496350c325e44b27c0ee1ffd739768262d139603d92ab3c8930df
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTTEAMS-MIGRATE-001
+  title: AgentTeams 迁移至 AgentCore
+  url: https://help.aliyun.com/zh/agentcore/agentteams-has-been-migrated-to-agentcore
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方迁移指南：AT 控制面资源可迁移到新 AC Workspace（网络/协作/User/模型/凭证元数据/MCP/Skill/模板/纳管 Agent/Team）；明确排除 OSS 运行时数据、记忆/产物、IM 同步、外部访问、历史任务/会话/用量；凭证值不进入普通报告；迁移完成不等于业务验收。
+  claims:
+  - ALI-10
+  - ALI-11
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTTEAMS-MIGRATE-001.txt
+    sha256: 63a0d5f45e2bffeb1950c3b8fd6f1054eedd07e79acd0358ed8e751b2bd383b9
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTCORE-OVERVIEW-001
+  title: AgentCore Overview
+  url: https://help.aliyun.com/en/agentcore/agentcore-product-overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方概述：Agent 构建与治理平台，覆盖构建运行、协作治理、可观测评估；支持 Agent/模板/模型/Skill/MCP/凭证/Team/IM 集成；区域为杭州/北京/上海/深圳/新加坡；CMS/PrivateLink/SchedulerX3 依赖另计。
+  claims:
+  - ALI-11
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTCORE-OVERVIEW-001.txt
+    sha256: 7e63c4f79ee44676121f76f996a2d70baa427af5c9f04638e7b98d35f60611b4
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-AGENTCORE-BILLING-001
+  title: AgentCore Billing
+  url: https://help.aliyun.com/en/agentcore/agentcore-billing-instructions
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方计费页：按量付费；上海 Compute CU 0.0000694 元/CU、Gateway 0.0000015、Storage 0.00025、协作管控面 3 元/小时、互联网传输 0.8 元/GB；新加坡/香港 Compute 0.0001、Storage 0.00028、管控面 4/4.5 元；未声明最低消费。协作管控面限免页当前 404，未把已过期活动当作现行权利。
+  claims:
+  - ALI-11
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-AGENTCORE-BILLING-001.txt
+    sha256: c24fb2d584ed5d5dcf25d44e7f541d051fe6ace370958b0253f60d0fff150040
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-AWS-DEVOPS-001
   title: AWS DevOps Agent
   url: https://aws.amazon.com/devops-agent/

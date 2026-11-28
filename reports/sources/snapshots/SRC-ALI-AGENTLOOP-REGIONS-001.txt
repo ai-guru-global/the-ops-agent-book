@@ -1,0 +1,9 @@
+AgentLoop 开服地域（阿里云官方文档）
+URL: https://help.aliyun.com/document_detail/3041139.html
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-06-18（UTC 毫秒 1781768273000）
+
+逐字：
+"开服地域是指物理的数据中心，智能体空间（AgentSpace）创建成功后不能更换地域。"
+支持 7 个地域：华东1（杭州）cn-hangzhou、华东2（上海）cn-shanghai、华北2（北京）cn-beijing、华北3（张家口）cn-zhangjiakou、华南1（深圳）cn-shenzhen、中国香港 cn-hongkong、新加坡 ap-southeast-1。

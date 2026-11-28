@@ -1,0 +1,21 @@
+AgentTeams 迁移至 AgentCore（阿里云官方文档）
+URL: https://help.aliyun.com/zh/agentcore/agentteams-has-been-migrated-to-agentcore
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+页面 lastModifiedTime: 2026-11-27（UTC 毫秒 1795767065000）
+
+迁移范围（逐字）：
+"本迁移适用于将一个 AT 实例迁移至一个新的 AC Workspace。默认在同一地域创建同名 Workspace；如需跨地域迁移，需要在迁移过程中单独确认。"
+"可迁移的控制面资源包括：Workspace 网络配置、协作能力、本地 User、模型供应商/模型、凭证元数据、MCP、Skill、Agent 模板、纳管 Agent、Team 配置。"
+
+明确排除（逐字）：
+"OSS 中 Agent 的运行时数据，包括运行期间产生的配置、记忆、临时产物、任务产物及相关持久化数据。"
+"账号集成中的钉钉、飞书同步配置。"
+"Agent 的外部访问配置。"
+"历史任务、会话、调用与用量数据。"
+"业务连通性、第三方服务可用性和业务验收。"
+
+安全与完成语义（逐字）：
+"密码、Credential value、API Key、Token、ClientSecret 和完整鉴权配置不会出现在普通清单、会话输出或最终报告中。Model Provider/MCP 的完整配置仅在确认后写入本地私有导出"
+"迁移完成表示已批准的资源迁移步骤和目标验证已完成；不表示调用方已切换、第三方渠道已验证或业务验收已完成。"
+失败处理：保留已创建目标资源并暂停，不自动回滚/删除/跳过；标准模式逐项确认，危险模式分阶段批量确认。
