@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 244 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 246 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -279,6 +279,8 @@ content_status: "reviewed"
 | SRC-CISCO-CLOUDCONTROL-001 | [Cisco Cloud Control - The unified platform for AgenticOps](https://www.cisco.com/site/us/en/solutions/artificial-intelligence/agentic-ops/cisco-cloud-control/index.html) | official_doc / NET-01 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-CISCO-CLOUDCONTROL-001.txt` |
 | SRC-CISCO-IQ-FAQ-001 | [FAQ - Cisco IQ Documentation](https://iq.cisco.com/docs/faq.html) | official_doc / NET-01 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-CISCO-IQ-FAQ-001.txt` |
 | SRC-H3C-UCENTER-001 | [H3C U-Center 统一运维平台](https://www.h3c.com/cn/Products_And_Solution/Operation/Service/U_Center_Intelligence/) | official_doc / NET-08 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-H3C-UCENTER-001.txt` |
+| SRC-H3C-UCENTER-LICENSE-001 | [U-Center 5.0 License 分拆激活配置举例（5W118）](https://www.h3c.com/cn/Service/Document_Software/Document_Center/AIOps/Catalog/U-Center/U-Center_5.0/Configure/Typical_Configuration_Example/H3C_U_Center_5.0_CE-22765/29/?CHID=1287216) | official_doc / NET-08 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-H3C-UCENTER-LICENSE-001.txt` |
+| SRC-H3C-UCENTER-MANUAL-001 | [H3C U-Center CMDB 5.0 用户手册（E71xx-5W103）](https://www.h3c.com/cn/d_202502/2353236_30005_0.htm) | official_doc / NET-08 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-H3C-UCENTER-MANUAL-001.txt` |
 | SRC-HPE-MIST-REQUIREMENTS-001 | [HPE Mist AI-Native Operations Guide - Requirements](https://networkingdocs.hpe.com/documentation/us/en/software/mist/mist-aiops/topics/concept/aiops-requirements.html) | official_doc / NET-02 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-HPE-MIST-REQUIREMENTS-001.txt` |
 | SRC-NOKIA-ASSURANCE-001 | [Nokia Assurance Center](https://www.nokia.com/autonomous-networks/assurance-center/) | official_doc / NET-05 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-NOKIA-ASSURANCE-001.txt` |
 | SRC-ZTE-UNISEER-001 | [ZTE UniSeer Intelligent Operation and Maintenance](https://www.zte.com.cn/global/solutions_latest/service_and_dgital_patform_01/transworkone02.html) | official_doc / NET-07 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ZTE-UNISEER-001.txt` |

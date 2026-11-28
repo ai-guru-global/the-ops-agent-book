@@ -2507,7 +2507,7 @@ sources:
   type: official_doc
   accessed_at: 2026-11-25
   review_by: 2027-02-22
-  notes: 官方页面支持潜在故障识别与告警根因关系；GA、区域、许可、驻留和退出未核实。
+  notes: 官方产品页确认 UniSeer 智能运维方案与潜在故障识别、告警根因关联、自动诊断恢复、预测预防、闭环优化；当前页面未给出 GA、区域、许可、驻留或退出条款。
   claims:
     - NET-07
   snapshot:
@@ -2521,7 +2521,7 @@ sources:
   type: official_doc
   accessed_at: 2026-11-25
   review_by: 2027-02-22
-  notes: 官方页面支持知识图谱、运维智能大脑、根因定位与故障预判；GA、区域、许可、驻留和退出未核实。
+  notes: 官方产品页支持知识图谱、运维智能大脑、根因定位与故障预判；U-Center 5.0 手册与 License 文档另见本组新来源；最低消费、驻留与完整退出未核实。
   claims:
     - NET-08
   snapshot:
@@ -2529,6 +2529,34 @@ sources:
     sha256: 385c127cea81a53c4faeead3fa8ad6b25a852dff0c8ecdeb9596a4668108e465
     captured_at: 2026-11-25
     method: html-to-text
+- source_id: SRC-H3C-UCENTER-MANUAL-001
+  title: H3C U-Center CMDB 5.0 用户手册（E71xx-5W103）
+  url: https://www.h3c.com/cn/d_202502/2353236_30005_0.htm
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方 5.0 手册：企业级统一运维“监、管、控、服、析”，云网端安 ICT 全域管理；B/S 访问、Unified Platform E71xx/Matrix 私有化部署；含资源/属性/资源类型的导入导出目录；支持信创与 AIGC。未给出数据驻留承诺或合同退出。
+  claims:
+  - NET-08
+  snapshot:
+    path: reports/sources/snapshots/SRC-H3C-UCENTER-MANUAL-001.txt
+    sha256: ff0d3024ee76f60e77c810b7d51857f6b06f56f53f9f78203b466236bfa883b7
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-H3C-UCENTER-LICENSE-001
+  title: U-Center 5.0 License 分拆激活配置举例（5W118）
+  url: https://www.h3c.com/cn/Service/Document_Software/Document_Center/AIOps/Catalog/U-Center/U-Center_5.0/Configure/Typical_Configuration_Example/H3C_U_Center_5.0_CE-22765/29/?CHID=1287216
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方 License 配置举例（2026-04-10）：U-Center 5.0 需 License 激活文件与运行正常的 License Server；通过设备信息、硬件绑定、激活文件安装、Server 连接（默认 5555）获取授权。未给出公开价格、最低消费或超额规则。
+  claims:
+  - NET-08
+  snapshot:
+    path: reports/sources/snapshots/SRC-H3C-UCENTER-LICENSE-001.txt
+    sha256: 53f68d365e86772665d3f2b729eec25e4dc66c4d2d01241748efca4a11a025f8
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-ARISTA-CLOUDVISION-001
   title: Arista CloudVision
   url: https://www.arista.com/en/products/eos/eos-cloudvision
@@ -2563,7 +2591,7 @@ sources:
   type: official_doc
   accessed_at: '2026-11-25'
   review_by: '2027-02-22'
-  notes: 官方产品页支持 AIOps 检测/关联、Agentic AI 推理、闭环、RCA 与预测；GA、区域、许可、驻留和退出未核实。
+  notes: 官方产品页确认 AI-driven 多厂商/多域/多技术网络保障、AIOps+Agentic AI、开放 API、RCA/预测/闭环自动化；客户结果为厂商宣称。当前页面未给出 GA、区域、许可、驻留或退出条款。
   claims:
     - NET-05
   snapshot:

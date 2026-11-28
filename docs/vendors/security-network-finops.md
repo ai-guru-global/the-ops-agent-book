@@ -76,10 +76,10 @@ flowchart TB
 | **Juniper (HPE)** | HPE Mist / Marvis VNA（NET-02） | 网络 AI 助手 + Agent | 官方文档支持 AI 洞察、Marvis 根因分析与动作建议；按 Base/Assurance/Marvis VNA 分权 | SRC-HPE-MIST-REQUIREMENTS-001 |
 | **HPE Aruba** | Aruba Central + Mist AI（NET-03） | 网络 AI 平台 | 官方页面支持多智能体编排与 Copilot；agentic mesh 正在部署，Copilot 需 Advanced | SRC-ARUBA-CENTRAL-001；SRC-ARUBA-CENTRAL-SUBSCRIPTIONS-001 |
 | **Arista** | CloudVision（NET-04） | 网络管理平台 | 官方页面支持 NetDL、AI/ML 分析、SaaS/本地部署、自动化与回滚；月订阅，具体条款未核实 | SRC-ARISTA-CLOUDVISION-001；SRC-ARISTA-EOS-LICENSING-001 |
-| **Nokia** | Assurance Center（NET-05） | 网络 AIOps | 官方页面支持 AIOps 检测/关联、Agentic AI 推理、闭环、RCA 与预测；GA 与商业细节未核实 | SRC-NOKIA-ASSURANCE-001 |
+| **Nokia** | Assurance Center（NET-05） | 网络 AIOps | 官方产品页确认多厂商/多域/多技术网络保障、AIOps+Agentic AI、开放标准 API、服务影响分析、RCA、预测与闭环自动化；98% 事件削减/56% 无人工解决为厂商宣称 | SRC-NOKIA-ASSURANCE-001 |
 | **华为** | iMaster NCE（NET-06） | 网络管控 | 官方产品页描述管理、控制、分析与 AI、开放网络 API，并称已在全球 120+ 国家部署；不是可用区或许可清单 | SRC-HW-IMASTERNCE-001 |
-| **中兴** | UniSeer 智能运维（NET-07） | 网络 AIOps | 官方页面支持潜在故障识别与告警根因关系；GA 与商业细节未核实 | SRC-ZTE-UNISEER-001 |
-| **H3C** | U-Center 统一运维平台（NET-08） | 网络 AIOps | 官方页面支持知识图谱、运维智能大脑、根因定位与故障预判；GA 与商业细节未核实 | SRC-H3C-UCENTER-001 |
+| **中兴** | UniSeer 智能运维（NET-07） | 网络 AIOps | 官方页面确认面向网络/服务/体验的一体化智能运维，含潜在故障识别、告警根因关联、自动诊断恢复、预测预防与闭环优化；30 分钟投诉定界为厂商页面表述 | SRC-ZTE-UNISEER-001 |
+| **H3C** | U-Center 统一运维平台（NET-08） | 网络 AIOps | 官方 U-Center 5.0 手册确认“监、管、控、服、析”五域与云网端安 ICT 统一管理，支持 B/S、E71xx/Matrix 私有化部署、信创与 AIGC；资源/属性/类型支持导入导出；运行需 License Server 授权 | SRC-H3C-UCENTER-001；SRC-H3C-UCENTER-MANUAL-001；SRC-H3C-UCENTER-LICENSE-001 |
 
 网络 Agent 的关键不是“会聊天”，而是**拓扑、遥测、变更安全**：它必须知道改一条 PFC/ACL/路由会影响谁，并且能预演、回滚、双人审批。
 
@@ -120,10 +120,10 @@ FinOps Agent 的典型任务是成本异常归因、闲置资源识别、规格�
 | NET-02 HPE Mist / Marvis | 2026-10-30 官方文档在列 | 未核实 | Base/Assurance/Marvis VNA 分权 | 未核实 | 未核实 | 集成 Teams/Zoom；完整退出未核实 |
 | NET-03 HPE Aruba Central | 官方称 agentic mesh 正在部署 | 云/本地/aaS/VPC 形态；区域清单未核实 | Foundation/Advanced；Copilot 需全设备 Advanced | 未核实 | 未核实 | 支持第三方遥测；完整退出未核实 |
 | NET-04 Arista CloudVision | 官方产品页；整体 GA 未核实 | SaaS/本地部署；区域清单未核实 | 官方称按月订阅、约定期限 | 未核实 | 未核实 | API 与网络快照；完整退出未核实 |
-| NET-05 Nokia Assurance Center | 官方产品页；整体 GA 未核实 | 官方称面向全球电信与关键任务企业；区域清单未核实 | 未核实 | 未核实 | 未核实 | 开放 API；完整退出未核实 |
+| NET-05 Nokia Assurance Center | 官方现行产品页；整体 GA 范围未核实 | 官方称服务全球电信与关键任务企业；区域清单未核实 | 未核实 | 未核实 | 未核实 | 开放标准 API；完整配置/数据导出与合同退出未核实 |
 | NET-06 iMaster NCE | 官方产品页；整体 GA 未核实 | 官方称 120+ 国家部署；非可用区清单 | 未核实 | 未核实 | 未核实 | 未核实 |
-| NET-07 中兴 UniSeer | 官方页面；整体 GA 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
-| NET-08 H3C U-Center | 官方页面；整体 GA 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| NET-07 中兴 UniSeer | 官方现行产品页；整体 GA 范围未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| NET-08 H3C U-Center | 官方 U-Center 5.0 手册与 License 文档（2026） | 私有化/本地部署（Unified Platform E71xx/Matrix），位置由客户环境决定；无公有云区域清单 | License 必需，经 License Server 分拆激活；公开价格未提供 | 未核实 | 未核实 | 资源/属性/资源类型支持导入导出；全量业务数据/日志/记忆导出与合同退出未核实 |
 | SEC-02 Google SecOps | Standard/Enterprise/Enterprise Plus；整体 GA 未核实 | 区域部署单区不跨流量；多区域 geo-redundant，有 feeds 时存在 RPO；完整清单未核实 | 年度采购注入容量；Standard 含 12 个月热保留 | 1x–3x 突发不是免超额额度；最低金额/超额单价未核实 | 区域部署单区存储；多区域同步/异步取决于 feeds；Gemini/SOAR 边界未核实 | 八类 UDM/检测/指标导自管 BigQuery；Enterprise Plus 不支持 BYOBQ；历史数据不迁移；12 天软删后永久删除含备份，删除不取消计费；完整配置/SOAR 导出未核实 |
 | SEC-05 SentinelOne Purple AI | 官方现行产品页；GA 未核实 | 未核实 | 未核实 | 未核实 | 官方称客户数据不用于训练；FedRAMP High | 未核实 |
 | SEC-06 Splunk AI in Security | 官方现行产品页；统一独立 GA 范围未核实 | 云与自管/本地部署；具体区域清单未核实 | AI 含于 ES Essentials/Premier；ES 可按 activity/workload/ingest 计费；AI Assistant 独立单价需询价 | 未核实 | AI Platform Service 为 Splunk Cloud 多租户服务；可选仅 Splunk-hosted 模型使数据留在 Splunk 环境，默认可组合第三方模型；prompt/response/log/feedback 可能用于训练，可在 ES 设置 opt-out | 使用仪表盘与审计轨迹；全量配置/日志/记忆导出与退出未核实 |

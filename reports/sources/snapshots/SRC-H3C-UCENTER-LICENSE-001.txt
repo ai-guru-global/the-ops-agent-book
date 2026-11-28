@@ -1,0 +1,21 @@
+29-U-Center 5.0 License分拆激活配置举例（H3C 官方文档）
+URL: https://www.h3c.com/cn/Service/Document_Software/Document_Center/AIOps/Catalog/U-Center/U-Center_5.0/Configure/Typical_Configuration_Example/H3C_U_Center_5.0_CE-22765/29/?CHID=1287216
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+手册：H3C U-Center 5.0典型配置举例-5W118；发布时间 2026/4/10 19:43:59。
+
+配置前提（逐字）：
+"U-Center 5.0产品安装完成，且已获取License激活文件。"
+"已安装License Server，且License Server运行正常。"
+"U-Center 5.0与License Server网络互通。"
+
+License Server 配置（逐字）：
+"登录U-Center 5.0，进入[系统>License管理>License信息]页面，配置License Server信息并连接。"
+"IP地址：License Server所在服务器的IP地址。"
+"端口号：默认为“5555”，与License Server授权服务端口号保持一致。"
+"客户端名称：License Server中添加License Client（U-Center 5.0）时配置的客户端名称。"
+"客户端密码：License Server中添加License Client（U-Center 5.0）时配置的客户端密码。"
+"连接成功后，即可从License Server获取授权，并可以在License信息列表中查看授权信息。"
+
+激活流程：获取设备信息文件 → 在 H3C Licensing 网站输入授权信息/绑定硬件/录入用户数据/确认激活 → 获取激活文件 → 安装激活文件 → 配置 License Server 获取授权。
+注：证明 U-Center 5.0 采用 License 授权与分拆激活；未给出公开价格、最低消费或超额规则。
