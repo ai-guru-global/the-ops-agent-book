@@ -1,0 +1,15 @@
+全域智能运维平台 STAROps 支持地域（官方文档摘录）
+URL: https://help.aliyun.com/zh/starops/product-overview/supported-regions-of-starops
+Captured: 2026-11-28
+Method: webfetch-markdown-excerpt
+
+官方区域要点：
+- 北京 cn-beijing：中国内地资源的默认服务地域。
+- 新加坡 ap-southeast-1：中国香港、中国澳门、中国台湾及中国内地之外资源的默认服务地域。
+- 法兰克福 eu-central-1：需提交工单申请。
+- 服务地域是处理查询结果并保存会话记录、诊断报告和长期任务结果的地域。
+- 服务地域可以与云资源所在地不同。
+- 官方给出跨地域/跨境访问示例，并要求结合实际资源所在地、服务地域和数据流向判断合规边界。
+
+证据边界：
+- 区域可用性以创建时控制台为准；本页不是合同级数据驻留承诺。

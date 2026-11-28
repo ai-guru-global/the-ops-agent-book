@@ -2,7 +2,7 @@
 title: 阿里 Agent 产品全景
 description: 官方 Agent 服务目录之外的阿里 Agent 运行时、框架、平台、治理与运维产品，以及它们与运维 Agent 生命周期的关系。
 owner: "Content Lead"
-last_verified: "2026-11-25"
+last_verified: "2026-11-28"
 review_by: "2027-02-25"
 content_status: "reviewed"
 ---
@@ -11,7 +11,7 @@ content_status: "reviewed"
 
 > 阿里官方 Agent 服务目录是“可即用产品”的导航层，不是阿里 Agent 产品的全部。做运维 Agent 选型时，先分清你买的是“Agent 产品”“Agent 运行时”“Agent 框架”还是“Agent 治理平台”。目录数量具有时点性，本轮未重新计数，不再把历史数量写成当前事实。
 >
-> 最后核实：**2026-11-24**；复核截止：**2027-02-22**。官方文档、项目仓库与公开报道分开登记。
+> 最后核实：**2026-11-28**；复核截止：**2027-02-22**。官方文档、项目仓库与公开报道分开登记。
 >
 > 全球与中国主要厂商的横向地图见[厂商与产品全景](../vendors/)。本文只深潜阿里。
 
@@ -23,7 +23,7 @@ content_status: "reviewed"
 | **Agent 运行时/基础设施** | 让 Agent 跑起来、隔离、观测 | AgentRun（ALI-02）、Agent Sandbox（ALI-03）、AgentBay（ALI-05） | 承载长任务、沙箱、弹性与执行边界 | SRC-ALI-AGENTRUN-001、SRC-ALI-SANDBOX-001、SRC-ALI-AGENTBAY-001 |
 | **Agent 开发框架** | 用代码构建 Agent/多 Agent | AgentScope（ALI-06）、Spring AI Alibaba（ALI-08）、Qwen-Agent（ALI-07） | 自建、深度集成、可控编排 | COM-AGENTSCOPE-001、COM-SPRING-AI-ALIBABA-001、COM-QWEN-AGENT-001 |
 | **Agent 开发/低代码平台** | 可视化/低代码构建 Agent、RAG、工具 | 百炼 / Model Studio（ALI-14） | 快速验证标准场景 | 模型计费与 Agent 安全防护有官方文档；完整运维场景需 POC |
-| **Agent 治理/观测/协作** | 多 Agent 治理、可观测、评估优化 | AgentLoop、AgentTeams、AgentCore（ALI-09–11，官方文档）；STAROps（ALI-16，公开报道） | 前三者已有官方能力/计费/区域文档；STAROps 仍为报道线索 | 官方来源 + PUB-ALI-SUMMIT-001 |
+| **Agent 治理/观测/协作** | 多 Agent 治理、可观测、评估优化 | AgentLoop、AgentTeams、AgentCore（ALI-09–11）；STAROps（ALI-16，AI 原生全域运维） | 前四者均有官方能力/计费/区域文档；STAROps 另有数据安全与跨境流向说明 | SRC-ALI-AGENTLOOP-BILLING-001；SRC-ALI-AGENTTEAMS-OVERVIEW-001；SRC-ALI-AGENTCORE-OVERVIEW-001；SRC-ALI-STAROPS-OVERVIEW-001 |
 
 ## 产品清单
 
@@ -41,8 +41,8 @@ content_status: "reviewed"
 | **AgentLoop**（ALI-09） | 观测/评估 | 官方文档确认 Agent 观测、评估、实验、审计、记忆库/经验库与优化任务；按量计费与 7 区域清单齐全 | Trace、评测、持续优化 | official_doc / SRC-ALI-AGENTLOOP-BILLING-001；SRC-ALI-AGENTLOOP-REGIONS-001 |
 | **AgentTeams**（ALI-10） | 多 Agent 协作/治理 | 官方文档确认 AI Worker 统一管理、多模型/MCP、团队权限与监控；公测免费但 9 项依赖另计，已提供迁移至 AgentCore 指南 | 多 Agent 事故指挥、跨域协作；按迁移范围评估 | official_doc / SRC-ALI-AGENTTEAMS-OVERVIEW-001；SRC-ALI-AGENTTEAMS-BILLING-001；SRC-ALI-AGENTTEAMS-MIGRATE-001 |
 | **AgentCore**（ALI-11） | 构建/治理平台 | 官方文档确认构建运行、协作治理、可观测评估全生命周期；模型/Skill/MCP/凭证/Team 管理；按 CU 计费与 5 区域清单 | 构建、治理、观测；依赖产品另计 | official_doc / SRC-ALI-AGENTCORE-OVERVIEW-001；SRC-ALI-AGENTCORE-BILLING-001；SRC-ALI-AGENTTEAMS-MIGRATE-001 |
-| **Agentic OS**（ALI-17） | Agent-first OS | 能力与状态未核实 | 主机级运维 Agent、系统诊断（场景建议） | 未核实 |
-| **STAROps**（ALI-16） | 运维平台 | 公开报道称其为全域智能运维平台；具体能力未核实 | 运维数据、流程、场景承载（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
+| **Agentic OS**（ALI-17） | Agent-first OS | 官方文档确认 cosh、OS Skills、AgentSecCore、AgentSight、Tokenless、AgentMemory、工作区快照与 SkillFS；AW 为技术预览 | 主机级运维 Agent、系统诊断、自然语言 Shell；切换系统盘前必须快照 | official_doc / SRC-ALI-AGENTICOS-001；SRC-ALI-AGENTICOS-FAQ-001；SRC-ALI-AGENTICOS-GETTINGSTARTED-001 |
+| **STAROps**（ALI-16） | 全域智能运维平台 | 官方文档确认自然语言目标、Agent 自主规划/安全执行/结果验证、7×24 运维、诊断报告与 Mission；公开计费、区域与数据安全说明齐全 | 云上运维数据、根因分析、容器巡检、数字员工协作 | official_doc / SRC-ALI-STAROPS-OVERVIEW-001；SRC-ALI-STAROPS-BILLING-001；SRC-ALI-STAROPS-PAYG-001；SRC-ALI-STAROPS-REGIONS-001；SRC-ALI-STAROPS-SECURITY-001 |
 | **Spring AI Alibaba**（ALI-08） | Java 框架 | 项目站点描述 Agent Framework、Graph、Studio、Admin | Java 生态的运维 Agent 集成 | community / COM-SPRING-AI-ALIBABA-001 |
 | **Qwen-Agent**（ALI-07） | Python 框架 | README 描述 instruction following、tool usage、planning、memory、Function Calling、MCP、RAG、Code Interpreter 等 | 快速构建 Qwen 生态 Agent；本地 Python executor 未沙箱化，仅限本地测试 | community / COM-QWEN-AGENT-001 |
 | **Qoder CN 家族**（ALI-18） | Agent 产品族 | 官方页面描述编码、办公、IDE/JetBrains/CLI 等形态与国内部署；QoderWork CN 将于 2027-09-05 停运，桌面版可导入任务记录/技能/记忆 | 研发/办公 Agent；按产品线核验导出与迁移 | official_doc / SRC-ALI-QODER-CN-001；SRC-ALI-QODER-CN-BILLING-001；SRC-ALI-QODERWORK-CN-001 |
@@ -53,7 +53,7 @@ content_status: "reviewed"
 
 - **AgentScope**：项目仓库自述的 Agent 框架，提供 Agent Service 与 TeamPipeline 等能力（ALI-06；COM-AGENTSCOPE-001）。它本身不是“一个可即用的运维 Agent”；Experimental 功能不得视为 GA。
 - **Agent Runtime**：阿里云的运行时能力产品化落在 **AgentRun**（ALI-02；SRC-ALI-AGENTRUN-001）。官方文档描述 Serverless Runtime、模型治理、Sandbox、工具、凭证与观测；Computer/Mobile Use 仍为规划方向（ALI-04；SRC-ALI-AGENTRUN-001）。
-- 因此，自建运维 Agent 的运行底座看 AgentRun/Agent Sandbox/AgentBay；现成产品导航看官方 Agent 服务目录。STAROps 与治理产品目前只有公开报道线索，需补官方文档。
+- 因此，自建运维 Agent 的运行底座看 AgentRun/Agent Sandbox/AgentBay；现成产品导航看官方 Agent 服务目录；全域运维闭环可评估 STAROps，主机级 Agent 运行环境可评估 Agentic OS。
 
 ## 映射到运维 Agent 生命周期
 
@@ -62,10 +62,10 @@ content_status: "reviewed"
 | **Plan** | 官方目录检索（ALI-01）；AgentRun/Model Studio 快速原型 | Model Studio 能力未核实 |
 | **Design** | AgentScope/Spring AI Alibaba 编排；AgentBay/Agent Sandbox 执行边界 | 社区项目自述；需 POC |
 | **Build** | AgentRun 代码/容器运行时、MCP/OpenAPI 工具 | 官方文档；Computer/Mobile Use 尚为规划 |
-| **Validate** | AgentRun Sandbox、历史回放、影子/灰度；AgentLoop 为候选 | AgentLoop 仅公开报道，评估能力未核实 |
-| **Release** | AgentRun 版本/Endpoint/灰度；Qoder Cloud Agents 为候选 | Qoder 能力未核实 |
-| **Operate** | AgentRun 观测与 Token 成本归因；Agentic OS/STAROps 为候选 | 后两者能力未核实或仅公开报道 |
-| **Improve** | AgentLoop/AgentTeams 为候选；评测集与 Runbook 迭代 | 具体评估、协作能力未核实 |
+| **Validate** | AgentRun Sandbox、历史回放、影子/灰度；AgentLoop 评估；STAROps 结果验证 | AgentLoop/STAROps 能力有官方文档；生产效果仍需 POC |
+| **Release** | AgentRun 版本/Endpoint/灰度；Qoder Cloud Agents 为候选 | Qoder 商业细节仍需按合同核验 |
+| **Operate** | AgentRun 观测与 Token 成本归因；STAROps 全域运维；Agentic OS 主机级运维 | STAROps/Agentic OS 有官方文档；地域、驻留与效果需按场景复核 |
+| **Improve** | AgentLoop/AgentTeams 评估与协作；STAROps 诊断与 Mission | 官方能力不等于独立评测；需建立自有数据集 |
 
 ## 商业字段证据卡
 
@@ -82,7 +82,8 @@ content_status: "reviewed"
 | ALI-10 AgentTeams | 公测免费；已提供迁移至 AgentCore 指南 | 杭州/北京/新加坡 | 产品公测免费；OSS/ACS/CMS/AI 网关/AI Registry/PrivateLink/SchedulerX3/ACS Sandbox/SLS 共 9 项依赖独立计费 | 最低消费/超额未核实 | 未核实 | 控制面资源可迁移；运行时数据/记忆/产物/历史会话与用量排除；完整退出未核实 |
 | ALI-11 AgentCore | 官方商业平台；按量付费 | 杭州/北京/上海/深圳/新加坡 | 上海 Compute CU 0.0000694 元、Gateway 0.0000015 元、Storage 0.00025 元；协作管控面 3 元/小时；互联网传输 0.8 元/GB；新加坡/香港价格更高 | 按量付费，无公开最低消费；协作管控面可选；CMS/PrivateLink/SchedulerX3 依赖另计 | 未核实 | AT→AC 控制面迁移；运行时数据/记忆/产物/历史排除；完整退出未核实 |
 | ALI-15 Qoder Cloud Agents | 官方商业服务；沙箱自 2026-08-10 起正式收费 | 未核实 | 个人空间 Credits 预付费；企业空间 SA 专用资源包；模型调用与沙箱 running 时长消耗 Credits，当前存储限时免费 | Credits 余额不足任务可能无法发起/继续；SA 可设上限；未设公开最低消费 | 未核实 | 环境销毁后数据清除；全量导出与合同退出未核实 |
-| ALI-16–17 STAROps / Agentic OS | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| ALI-16 STAROps | 官方商业产品；7×24 数字员工运维 | 北京（内地默认）、新加坡（港澳台及海外默认）、法兰克福（工单申请）；服务地域可与资源地域不同 | 包年包月/按量/积分包叠加；普惠版免费 2,500 积分/月；专业版 999 元/月、高级版 3,996、旗舰版 9,990；按量积分 0.01 元、值班费 19 元/人/自然日 | 新用户包 10,000 积分/31 天；月度免费额度不结转；积分用完自动转按量；值班费仅无有效订阅的存量用户缴纳 | 原始数据留云产品地域；会话/报告/Mission 结果存所选服务地域；跨法域查询会传至服务地域并弹合规提示 | Mission 删除后关联事项/报告/会话永久清除；完整导出与合同退出未核实 |
+| ALI-17 Agentic OS | 官方镜像文档；核心组件已开源；AW 为技术预览 | 未核实 | 镜像免费；ECS vCPU/内存/存储/带宽/快照与模型调用另计；阿里云认证有免费体验额度，API Key 按服务商定价 | 镜像无单独最低消费；ECS/模型按各自计费规则，具体配额与超额未核实 | 未核实 | 核心组件开源可自部署；切换系统盘会清除原系统盘数据；完整退出流程未核实 |
 | ALI-18 Qoder CN 家族 | 官方在售；QoderWork CN 将于 2027-09-05 停运，其他产品不受影响 | 国内部署口径；Enterprise VPC 支持独立实例/存储与专有网络；未公布完整区域清单 | 个人 Pro 59 元/月、Pro+ 169、Ultra 559；Teams 99 元/席位·月、Enterprise 149、VPC 199；Credits 资源包另购 | Enterprise 10 席位起、VPC 50 席位起；资源包到期未用清零且不退款；SA 可按量后付费 | 官方称基于国内主流模型与国内部署；Enterprise VPC 含独立实例/存储、专有网络、访问控制与 IP 白名单 | QoderWork CN 桌面版可导入任务记录/技能/记忆；全量导出与合同退出未核实 |
 | ALI-14 百炼 / Model Studio | 官方文档；安全高级防护截至 2026-09 限时免费，正式计费前至少提前 1 个月通知 | 模型价格页列北京/新加坡/弗吉尼亚等条目；完整区域清单未核实 | Agent 安全高级防护正式计费后 ¥0.42/运行席位·小时 + 超额 ¥0.0015/Credit；默认防护免费 | 每席位每日独立 300 Credits、24 小时有效不结转；超额按实际用量 | 未核实 | 未核实 |
 
@@ -104,5 +105,13 @@ content_status: "reviewed"
 - COM-QWEN-AGENT-001：[Qwen-Agent GitHub](https://github.com/QwenLM/Qwen-Agent)
 - COM-SPRING-AI-ALIBABA-001：[Spring AI Alibaba](https://spring-ai-alibaba.github.io)
 - PUB-ALI-SUMMIT-001：[2026 阿里云峰会 Agent Native 产品报道](https://culture.ifeng.com/c/8tPjCX8bdEh)（公开报道，非官方能力证明）
+- SRC-ALI-STAROPS-OVERVIEW-001：[STAROps 产品概览](https://help.aliyun.com/zh/product/3027368.html)
+- SRC-ALI-STAROPS-BILLING-001：[STAROps 计费信息](https://help.aliyun.com/zh/starops/product-overview/billing-information)
+- SRC-ALI-STAROPS-PAYG-001：[STAROps 按量付费说明](https://help.aliyun.com/zh/starops/product-overview/pay-as-you-go-instructions)
+- SRC-ALI-STAROPS-REGIONS-001：[STAROps 支持地域](https://help.aliyun.com/zh/starops/product-overview/supported-regions-of-starops)
+- SRC-ALI-STAROPS-SECURITY-001：[STAROps 数据安全合规说明](https://help.aliyun.com/zh/starops/security-and-compliance/data-security-compliance-instructions)
+- SRC-ALI-AGENTICOS-001：[Agentic OS 产品概览](https://help.aliyun.com/zh/alinux/agentic-os)
+- SRC-ALI-AGENTICOS-FAQ-001：[Agentic OS FAQ](https://help.aliyun.com/zh/alinux/faq)
+- SRC-ALI-AGENTICOS-GETTINGSTARTED-001：[Agentic OS 快速入门](https://help.aliyun.com/zh/alinux/agentic-os-getting-started)
 
-最后核实：**2026-11-24**；复核截止：**2027-02-22**。完整字段与快照说明见[来源注册表](./source-registry)。
+最后核实：**2026-11-28**；复核截止：**2027-02-22**。完整字段与快照说明见[来源注册表](./source-registry)。

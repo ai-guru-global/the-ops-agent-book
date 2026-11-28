@@ -3,7 +3,7 @@ pageClass: vendor-cloud
 title: 中国云厂商
 description: 阿里云、华为云、腾讯云、百度智能云、火山引擎、京东云、移动云、浪潮云与国产 AIOps 厂商的运维 Agent 地图。
 owner: "Vendor Researcher"
-last_verified: "2026-11-25"
+last_verified: "2026-11-28"
 review_by: "2027-02-25"
 content_status: "reviewed"
 ---
@@ -12,7 +12,7 @@ content_status: "reviewed"
 
 > 中国市场的运维 Agent 有三股力量：云厂商的“云上智能运维”、传统 AIOps/ITOM 厂商的“Agent 化升级”、以及 Agent 平台厂商的“运维场景下沉”。选型时同时看云生态绑定、信创/私有化与数据不出域。
 >
-> 最后核实：**2026-11-25**；复核截止：**2027-02-22**。官方文档、官方产品页、公开报道分别登记，不混用。
+> 最后核实：**2026-11-28**；复核截止：**2027-02-22**。官方文档、官方产品页、公开报道分别登记，不混用。
 
 ::: diagram 图 38 · 中国云事实核验流 | synthetic/方法示意；官方事实、公开报道与营销宣称分账，证据冲突或正文缺失保持未核实，硬约束拒绝、POC 失败与退出均显式处理；本图不构成厂商能力证明。
 ```mermaid
@@ -58,10 +58,10 @@ flowchart TB
 | **AgentScope**（ALI-06） | 开源框架 | 多 Agent | 项目 README 描述 Agent Service、TeamPipeline 委派与 ModelRouterMiddleware；Realtime voice/SOP 标为 Experimental，不写成 GA | COM-AGENTSCOPE-001 |
 | **百炼 / Model Studio**（ALI-14） | Agent 平台 | 通用 | 官方价格页证实模型服务按量计费与部分地域条目；安全文档确认默认防护免费自动启用、高级防护含 7 项策略与风险审计；完整 Agent 平台驻留与退出需按合同另核 | SRC-ALI-MODELSTUDIO-PRICING-001；SRC-ALI-AGENT-SECURITY-BILLING-001 |
 | **Qoder Cloud Agents**（ALI-15） | 托管运行时 | 长任务/异步 | 官方文档确认全托管 Agent 运行平台、API/SDK/MCP、Session 隔离容器与环境销毁清数据；个人 Credits 预付、企业 SA 专用资源包，模型/沙箱按用量扣减 | SRC-QODER-CLOUDAGENTS-BILLING-001；SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001 |
-| **STAROps**（ALI-16） | 运维平台 | 全域智能运维 | 公开报道称其为全域智能运维平台；具体能力与生产可用性未核实 | PUB-ALI-SUMMIT-001 |
-| **Alibaba Cloud Linux 4 Agentic Edition / Agentic OS**（ALI-17） | Agent-first OS | 主机/系统运维 | 官方文档称镜像免费、计算/存储/模型资源另计，核心组件已开源；支持 x86 并建议至少 2GB 内存 | SRC-ALI-AGENTICOS-001 |
+| **STAROps**（ALI-16） | 全域智能运维平台 | 云上运维/根因/巡检 | 官方文档确认自然语言目标、Agent 自主规划/安全执行/结果验证、7×24 运维、诊断报告与 Mission；计费、区域与跨境数据边界齐全 | SRC-ALI-STAROPS-OVERVIEW-001；SRC-ALI-STAROPS-BILLING-001；SRC-ALI-STAROPS-PAYG-001；SRC-ALI-STAROPS-REGIONS-001；SRC-ALI-STAROPS-SECURITY-001 |
+| **Alibaba Cloud Linux 4 Agentic Edition / Agentic OS**（ALI-17） | Agent-first OS | 主机/系统运维 | 官方文档确认 cosh、OS Skills、AgentSecCore、AgentSight、Tokenless、AgentMemory、工作区快照与 SkillFS；镜像免费，ECS/模型另计，核心组件开源 | SRC-ALI-AGENTICOS-001；SRC-ALI-AGENTICOS-FAQ-001；SRC-ALI-AGENTICOS-GETTINGSTARTED-001 |
 
-阿里的已核验范围覆盖“**目录导航 + AgentRun 运行时 + 两类沙箱 + AgentScope 框架**”。公开报道条目单独标注，详见[阿里 Agent 产品全景](../appendix/alibaba-agent-landscape)。
+阿里的已核验范围覆盖“**目录导航 + AgentRun 运行时 + 两类沙箱 + STAROps 全域运维 + Agentic OS 主机环境**”。公开报道条目单独标注，详见[阿里 Agent 产品全景](../appendix/alibaba-agent-landscape)。
 
 ## 华为云 / 华为
 
@@ -152,7 +152,8 @@ flowchart TB
 | CN-BD-06 秒哒 | 公有云文档；整体 GA 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 多数新应用可导出源码；旧应用不支持，复杂应用需二次开发 |
 | ALI-14 Model Studio | 官方文档；安全高级防护截至 2026-09 限时免费，正式计费前至少提前 1 个月通知 | 价格页列北京/新加坡/弗吉尼亚等；完整清单未核实 | 模型服务按量；Agent 安全高级防护正式计费后 ¥0.42/运行席位·小时 + 超额 ¥0.0015/Credit；默认防护免费 | 每席位每日独立 300 Credits、24 小时有效不结转；超额按实际用量 | 未核实 | 未核实 |
 | ALI-15 Qoder Cloud Agents | 官方商业服务；沙箱自 2026-08-10 起正式收费 | 未核实 | 个人空间 Credits 预付费；企业空间 SA 专用资源包；模型调用与沙箱 running 时长消耗 Credits，当前存储限时免费 | Credits 余额不足任务可能无法发起/继续；SA 可设上限；未设公开最低消费 | 未核实 | 环境销毁后数据清除；全量导出与合同退出未核实 |
-| ALI-17 Agentic OS | 官方镜像文档；商业 SLA 未核实 | 未核实 | 镜像免费；计算/存储/模型等资源另计 | 未核实 | 未核实 | 核心组件开源；完整退出流程未核实 |
+| ALI-16 STAROps | 官方商业产品；7×24 数字员工运维 | 北京（内地默认）、新加坡（港澳台及海外默认）、法兰克福（工单申请）；服务地域可与资源地域不同 | 包年包月/按量/积分包叠加；普惠版免费 2,500 积分/月；专业版 999 元/月、高级版 3,996、旗舰版 9,990；按量积分 0.01 元、值班费 19 元/人/自然日 | 新用户包 10,000 积分/31 天；月度免费额度不结转；积分用完自动转按量；值班费仅无有效订阅的存量用户缴纳 | 原始数据留云产品地域；会话/报告/Mission 结果存所选服务地域；跨法域查询会传至服务地域并弹合规提示 | Mission 删除后关联事项/报告/会话永久清除；完整导出与合同退出未核实 |
+| ALI-17 Agentic OS | 官方镜像文档；核心组件已开源；AW 为技术预览 | 未核实 | 镜像免费；ECS vCPU/内存/存储/带宽/快照与模型调用另计；阿里云认证有免费体验额度，API Key 按服务商定价 | 镜像无单独最低消费；ECS/模型按各自计费规则，具体配额与超额未核实 | 未核实 | 核心组件开源可自部署；切换系统盘会清除原系统盘数据；完整退出流程未核实 |
 | CN-TX-05 ADP | 官方产品页；整体 GA 未核实 | 未核实 | 云部署/私有化 License；私有化在客户 TKE | 未核实 | 未核实 | 未核实 |
 | CN-TX-06 TCOP | AI 工作台免费公测；整体未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | CN-OT-01 智能运维助手 | 公测 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
@@ -166,7 +167,7 @@ flowchart TB
 | CN-DOM-04 炎龙 SREAgent | 官方企业版 V4.17.1；整体 GA 未核实 | 未核实 | 未核实 | 未核实 | 官方宣称私有部署数据不出域 | 未核实 |
 | CN-DOM-05 新炬 IT 运维智能体 | 官方新闻；独立产品名/GA 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | CN-DOM-06 ManageEngine | 厂商博客；整体 GA 未核实 | 未核实 | 官方称 AI 功能不另收费；基础许可未核实 | 30 天试用；最低消费未核实 | 官方称支持本地/国内云；具体配置未核实 | 未核实 |
-| ALI-16、CN-TX-01–04、CN-BD-01、CN-DOM-01 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| CN-TX-01–04、CN-BD-01、CN-DOM-01 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 
 ## 选型提示
 

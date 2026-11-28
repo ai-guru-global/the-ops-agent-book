@@ -1,0 +1,16 @@
+Agentic OS 常见问题（官方文档摘录）
+URL: https://help.aliyun.com/zh/alinux/faq
+Captured: 2026-11-28
+Method: webfetch-markdown-excerpt
+
+官方问答要点：
+- Agentic OS 是基于 Alinux4 构建的 Agent 增强版，完全兼容 Alinux4 能力。
+- 镜像本身免费；ECS 实例（vCPU、内存、存储、公网带宽、快照）和大模型调用正常计费。
+- ECS 创建页选择 Alibaba Cloud Linux 4 LTS 64 位 Agentic 版；需绑定公网 IP，建议内存 ≥ 2GB，仅支持 x86 架构。
+- 大模型调用计费取决于认证方式：阿里云认证有一定免费额度，仅支持千问系列文本模型且不保证速度和成功率；使用自己的 API Key 按对应服务商定价计费。
+- API Key 支持百炼与 OpenAI 兼容端点。
+- 多用户登录不共享配置，具有独立的模型配置和 API Key。
+- Agentic OS 代码已开源：https://github.com/alibaba/anolisa
+
+证据边界：
+- 本页未公布完整地域清单、数据驻留承诺或商业 SLA。

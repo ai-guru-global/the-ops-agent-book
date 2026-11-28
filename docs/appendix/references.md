@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 246 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 253 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -43,7 +43,9 @@ content_status: "reviewed"
 | SRC-ALI-AGENTBAY-PRICING-20260518-001 | [AgentBay 计价调整公告（2026-05-18 生效）](https://help.aliyun.com/zh/agentbay/product-overview/agentbay-pricing-adjustment-announcement) | official_release / ALI-05 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTBAY-PRICING-20260518-001.txt` |
 | SRC-ALI-AGENTCORE-BILLING-001 | [AgentCore Billing](https://help.aliyun.com/en/agentcore/agentcore-billing-instructions) | official_doc / ALI-11 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTCORE-BILLING-001.txt` |
 | SRC-ALI-AGENTCORE-OVERVIEW-001 | [AgentCore Overview](https://help.aliyun.com/en/agentcore/agentcore-product-overview) | official_doc / ALI-11 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTCORE-OVERVIEW-001.txt` |
-| SRC-ALI-AGENTICOS-001 | [Alibaba Cloud Linux 4 Agentic Edition 产品概览](https://help.aliyun.com/zh/alinux/agentic-os) | official_doc / ALI-17 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-001.txt` |
+| SRC-ALI-AGENTICOS-001 | [Alibaba Cloud Linux 4 Agentic Edition 产品概览](https://help.aliyun.com/zh/alinux/agentic-os) | official_doc / ALI-17 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-001.txt` |
+| SRC-ALI-AGENTICOS-FAQ-001 | [Agentic OS 常见问题](https://help.aliyun.com/zh/alinux/faq) | official_doc / ALI-17 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-FAQ-001.txt` |
+| SRC-ALI-AGENTICOS-GETTINGSTARTED-001 | [Alibaba Cloud Linux 4 Agentic Edition 快速入门](https://help.aliyun.com/zh/alinux/agentic-os-getting-started) | official_doc / ALI-17 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTICOS-GETTINGSTARTED-001.txt` |
 | SRC-ALI-AGENTLOOP-BILLING-001 | [AgentLoop 计费说明](https://help.aliyun.com/zh/agentloop/product-overview/agentloop-billing-overview) | official_doc / ALI-09 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTLOOP-BILLING-001.txt` |
 | SRC-ALI-AGENTLOOP-REGIONS-001 | [AgentLoop 开服地域](https://help.aliyun.com/document_detail/3041139.html) | official_doc / ALI-09 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTLOOP-REGIONS-001.txt` |
 | SRC-ALI-AGENTRUN-001 | [AgentRun 是什么](https://help.aliyun.com/zh/agentrun/what-is-agentrun) | official_doc / ALI-02、ALI-04 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTRUN-001.txt` |
@@ -60,6 +62,11 @@ content_status: "reviewed"
 | SRC-ALI-SANDBOX-BILLING-001 | [Agent Sandbox 计费概述](https://help.aliyun.com/zh/agent-sandbox/product-overview/billing-overview) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-BILLING-001.txt` |
 | SRC-ALI-SANDBOX-OVERVIEW-001 | [什么是 Agent Sandbox](https://help.aliyun.com/zh/agent-sandbox/product-overview/agent-sandbox-overview) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-OVERVIEW-001.txt` |
 | SRC-ALI-SANDBOX-REGIONS-001 | [Agent Sandbox 开服地域](https://help.aliyun.com/zh/agent-sandbox/product-overview/open-service-area) | official_doc / ALI-03 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-SANDBOX-REGIONS-001.txt` |
+| SRC-ALI-STAROPS-BILLING-001 | [全域智能运维平台 STAROps 计费信息](https://help.aliyun.com/zh/starops/product-overview/billing-information) | official_doc / ALI-16 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-STAROPS-BILLING-001.txt` |
+| SRC-ALI-STAROPS-OVERVIEW-001 | [全域智能运维平台 STAROps 产品概览](https://help.aliyun.com/zh/product/3027368.html) | official_doc / ALI-16 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-STAROPS-OVERVIEW-001.txt` |
+| SRC-ALI-STAROPS-PAYG-001 | [全域智能运维平台 STAROps 按量付费说明](https://help.aliyun.com/zh/starops/product-overview/pay-as-you-go-instructions) | official_doc / ALI-16 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-STAROPS-PAYG-001.txt` |
+| SRC-ALI-STAROPS-REGIONS-001 | [全域智能运维平台 STAROps 支持地域](https://help.aliyun.com/zh/starops/product-overview/supported-regions-of-starops) | official_doc / ALI-16 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-STAROPS-REGIONS-001.txt` |
+| SRC-ALI-STAROPS-SECURITY-001 | [全域智能运维平台 STAROps 数据安全合规说明](https://help.aliyun.com/zh/starops/security-and-compliance/data-security-compliance-instructions) | official_doc / ALI-16 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-STAROPS-SECURITY-001.txt` |
 | SRC-QODER-CLOUDAGENTS-BILLING-001 | [Qoder Cloud Agents 计费](https://docs.qoder.com/zh/cloud-agents/billing) | official_doc / ALI-15 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-QODER-CLOUDAGENTS-BILLING-001.txt` |
 
 ### 全球云厂商

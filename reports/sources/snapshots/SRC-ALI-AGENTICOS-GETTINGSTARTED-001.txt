@@ -1,0 +1,19 @@
+Alibaba Cloud Linux 4 Agentic Edition 快速入门（官方文档摘录）
+URL: https://help.aliyun.com/zh/alinux/agentic-os-getting-started
+Captured: 2026-11-28
+Method: webfetch-markdown-excerpt
+
+官方快速入门要点：
+- Agentic OS 运行于 ECS x86 实例，建议内存大于 4 GiB。
+- 使用镜像 Alibaba Cloud Linux 4 LTS 64-bit Agentic Edition。
+- 需要公网 IP/EIP 或公网带宽。
+- 已有 x86 ECS 实例可以切换到 Agentic 镜像。
+- 切换操作系统会替换系统盘并清除原系统盘数据，操作前应先创建快照。
+- cosh 提供 Shell 与自然语言交互。
+- 模型授权方式包括阿里云认证、Coding Plan、Token Plan、DashScope/百炼 API Key 与 OpenAI 兼容端点。
+- 内置系统级 Skills 覆盖运维、安全加固和故障诊断。
+- 示例包括内核升级、漏洞修复、性能调优和 OpenClaw 安装。
+- 命令包括 /stats、/mode approval trust、/skills 和 /help。
+
+证据边界：
+- 系统盘切换提示是运维操作风险说明，不等于平台数据导出或合同退出承诺。

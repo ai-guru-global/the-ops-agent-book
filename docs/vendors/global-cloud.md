@@ -79,13 +79,13 @@ Microsoft 的已核验路线是“**Azure Copilot + SRE Agent + Foundry + GitHub
 | 产品 | 形态 | 运维域 | 关键能力（claim） | source_id |
 | --- | --- | --- | --- | --- |
 | **Gemini Cloud Assist**（GC-GO-01） | 内嵌助手 | 云运维/可观测 | 官方文档支持设计/部署/排障/优化、多 Agent 工具调用与专用 Agent Identity；明确 Preview/Pre-GA | SRC-GOOGLE-CLOUD-ASSIST-001 |
-| **Gemini agent**（GC-GO-02） | 通用工作 Agent | 跨 Workspace/企业系统 | 官方公告称已发布 universal agent for work，可连接业务系统并交付成果；GA、区域与商业条款未核实 | SRC-GO-GEMINI-AGENT-001 |
+| **Gemini agent**（GC-GO-02） | 通用工作 Agent | 跨 Workspace/企业系统 | 官方公告称已发布 universal agent for work，可规划工作、调用 Skills/工具、连接业务系统并交付成果；公告称可选择模型并内置成本控制；GA、区域与商业条款未核实 | SRC-GO-GEMINI-AGENT-001 |
 | **Gemini Enterprise / Workspace**（GC-GO-03） | 内嵌助手 | 办公/企业知识 | 官方文档支持企业搜索、Assistant、connectors、Agent Registry/Workflow Builder 与项目/位置绑定许可；部分模型路由 global 时无区域 DRZ；超额用量与项目月度支出上限有官方控制 | SRC-GOOGLE-GEMINI-ENTERPRISE-LOCATIONS-001；SRC-GOOGLE-GEMINI-ENTERPRISE-LICENSES-001；SRC-GOOGLE-GEMINI-ENTERPRISE-QUOTAS-001；SRC-GOOGLE-GEMINI-ENTERPRISE-BILLING-001 |
 | **Google Security Operations (Gemini)**（GC-GO-04） | 安全运营 | SecOps | 官方文档支持 Standard/Enterprise/Enterprise Plus、SIEM/SOAR/UEBA/Gemini 与自管 BigQuery 导出；BYOBQ 不适用于 Enterprise Plus；区域部署不跨区流量，多区域按 feeds 采用同步或异步复制；删除租户不自动取消计费 | SRC-GOOGLE-SECOPS-PACKAGES-001；SRC-GOOGLE-SECOPS-EXPORT-001；SRC-GOOGLE-SECOPS-DEPROVISION-001；SRC-GOOGLE-SECOPS-QUOTAS-001；SRC-GOOGLE-SECOPS-DR-001 |
 | **Gemini Code Assist**（GC-GO-05） | 内嵌编码助手 | 研发 | 官方文档称 2026-10-09 起停售新订阅；存量年付可续订至 2027-01-31、月付至 2027-12-31，并转向 Antigravity | SRC-GOOGLE-CODEASSIST-SUNSET-001 |
 | **Agent Development Kit（ADK）**（GC-GO-06；Agentspace 已并入 Gemini Enterprise，Agent Engine 现称 Gemini Enterprise Agent Platform） | Agent 框架 | 通用 | Google 官方仓库发布 ADK 2.0 GA，支持多 Agent 工作流与动态协作；托管 Agent Platform Runtime 在 23 个区域提供 v1 GA，官方文档给出 at-rest DRZ、CMEK/VPC-SC 矩阵与逐模型 ML processing 驻留承诺 | SRC-GO-ADK-V2-001；SRC-GO-AGENT-PLATFORM-001；SRC-GO-AGENT-LOCATIONS-001；SRC-GO-AGENT-DRZ-001 |
 
-Google 条目仅保留产品导航；本轮不把发布报道或历史记忆升级为官方能力结论。
+Google 条目以官方文档与公告为边界；Gemini agent 的 GA、区域、许可与退出仍未获得可归档的官方正文，不把搜索摘要升级为商业结论。
 
 ## IBM
 

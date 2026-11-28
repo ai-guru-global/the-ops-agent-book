@@ -415,17 +415,16 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
+        "SRC-ALI-STAROPS-OVERVIEW-001",
+        "SRC-ALI-STAROPS-BILLING-001",
+        "SRC-ALI-STAROPS-PAYG-001",
+        "SRC-ALI-STAROPS-REGIONS-001",
+        "SRC-ALI-STAROPS-SECURITY-001",
         "PUB-ALI-SUMMIT-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
-        "data_residency",
-        "export_exit",
-        "licensing_pricing",
-        "minimum_overage",
-        "other",
-        "region",
-        "status"
+        "export_exit"
       ]
     },
     {
@@ -447,16 +446,16 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
-        "SRC-ALI-AGENTICOS-001"
+        "SRC-ALI-AGENTICOS-001",
+        "SRC-ALI-AGENTICOS-FAQ-001",
+        "SRC-ALI-AGENTICOS-GETTINGSTARTED-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
         "data_residency",
         "export_exit",
         "minimum_overage",
-        "other",
-        "region",
-        "status"
+        "region"
       ]
     },
     {
@@ -3992,13 +3991,13 @@
       "P2": 17
     },
     "unverified_field_counts": {
-      "status": 78,
-      "region": 98,
-      "licensing_pricing": 68,
-      "minimum_overage": 114,
-      "data_residency": 95,
+      "status": 76,
+      "region": 97,
+      "licensing_pricing": 67,
+      "minimum_overage": 113,
+      "data_residency": 94,
       "export_exit": 122,
-      "other": 39
+      "other": 37
     }
   },
   "field_definitions": {
