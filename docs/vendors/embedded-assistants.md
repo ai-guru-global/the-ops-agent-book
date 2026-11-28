@@ -125,7 +125,7 @@ flowchart TB
 | --- | --- | --- | --- |
 | 官方 Agent 服务目录（ALI-01） | 官方目录入口存在；本轮未重新计数，历史数量不作为当前事实 | 数据库、ECS、OSS、安全、网络、运维等导航 | SRC-ALI-CATALOG-001 |
 | AgentRun（ALI-02） | Serverless Runtime、模型治理、Sandbox、MCP/Function Call、凭证与观测 | 承载自建运维 Agent；Computer/Mobile Use 为规划方向 | SRC-ALI-AGENTRUN-001 |
-| Qoder Cloud Agents（ALI-15） | 能力与状态未核实 | 长任务/异步运维（场景建议） | 未核实 |
+| Qoder Cloud Agents（ALI-15） | 官方文档确认全托管 Agent 运行平台、API/SDK/MCP、Session 隔离与环境销毁清数据；Credits 计费 | 长任务/异步运维（场景建议） | SRC-QODER-CLOUDAGENTS-BILLING-001；SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001 |
 | 千问办公 / AgentOne（EMB-ALI-01） | QwenWork 支持文件/技能/连接器/定时任务与交付物下载；Lingyang AgentOne 支持企业 Agent 开发与系统连接 | 办公/业务运营（场景建议） | SRC-ALI-QWENWORK-INTRO-001；SRC-ALI-LINGYANG-AGENTONE-001 |
 
 ### 企业软件

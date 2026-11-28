@@ -1245,14 +1245,14 @@ sources:
   type: official_doc
   accessed_at: '2026-11-25'
   review_by: '2027-02-22'
-  notes: 官方文档支持个人 Credits 预付费、企业资源包、模型与沙箱按用量扣减；当前部分存储不消耗 Credits，规则可能调整；导出/删除与驻留未核实。
+  notes: 官方计费页（2026-11-28 刷新）：个人空间 Credits 预付费、企业空间 SA 专用资源包；模型调用按 Token 折算 Credits，沙箱自 2026-08-10 起按 running 时长收费（pause/idle/terminated 不计费），按秒计量/小时结算；失败模型调用不扣 Credits；当前存储限时免费；SA 可设 Credits 上限；未给出专属单价、区域清单或驻留承诺。
   claims:
   - ALI-15
   snapshot:
     path: reports/sources/snapshots/SRC-QODER-CLOUDAGENTS-BILLING-001.txt
-    sha256: 695c845eb95f4aa85942bf6e84f216809ebc353682dc74bed3b07bb362dcab8f
-    captured_at: '2026-11-25'
-    method: html-to-text
+    sha256: a791cf51f19d3f2e68659b85c4ee2dedfd774de074d4974154250378d1fc3fe5
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-ALI-AGENTICOS-001
   title: Alibaba Cloud Linux 4 Agentic Edition 产品概览
   url: https://help.aliyun.com/zh/alinux/agentic-os
@@ -2235,6 +2235,20 @@ sources:
     sha256: c58dc77159ff1f2c0beb17353625e3ad7edfbaa37e0653e0900f2c4cc1f7240d
     captured_at: 2026-11-25
     method: html-to-text-or-rendered-text
+- source_id: SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001
+  title: Qoder Cloud Agents 概览
+  url: https://docs.qoder.com/zh/cloud-agents/overview
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方文档：全托管 Agent 运行平台，API 定义 Agent、Environment、Session、SSE 事件；支持 Plugin/Skill/MCP/Python/TypeScript/Go/Java SDK、PAT/SAT、多 Agent 与持久化记忆；每 Session 隔离容器，环境销毁后数据清除；未给出区域清单或驻留承诺。
+  claims:
+  - ALI-15
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001.txt
+    sha256: b655af8e4db4a487514bd330913c1b7189728a4669ad8e1e91bb817b7960c564
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-HW-CCAE-001
   title: 华为 CCAE 新型基础设施
   url: https://www.huawei.com/cn/huaweitech/publication/202402/unleashing-intelligence-with-new-infrastructure

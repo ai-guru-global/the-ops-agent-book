@@ -372,8 +372,7 @@
       "product": "Qoder Cloud Agents",
       "pages": [
         "docs/appendix/alibaba-agent-landscape.md",
-        "docs/vendors/china-cloud.md",
-        "docs/vendors/embedded-assistants.md"
+        "docs/vendors/china-cloud.md"
       ],
       "status": "needs_evidence",
       "owner": "Vendor Researcher",
@@ -387,17 +386,14 @@
       ],
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
-        "SRC-QODER-CLOUDAGENTS-BILLING-001"
+        "SRC-QODER-CLOUDAGENTS-BILLING-001",
+        "SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
         "data_residency",
         "export_exit",
-        "licensing_pricing",
-        "minimum_overage",
-        "other",
-        "region",
-        "status"
+        "region"
       ]
     },
     {
@@ -487,7 +483,7 @@
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
-        "other"
+        "export_exit"
       ]
     },
     {
@@ -3990,7 +3986,7 @@
     "by_page": {
       "docs/appendix/alibaba-agent-landscape.md": 16,
       "docs/vendors/china-cloud.md": 43,
-      "docs/vendors/embedded-assistants.md": 26,
+      "docs/vendors/embedded-assistants.md": 25,
       "docs/vendors/global-cloud.md": 25,
       "docs/vendors/observability-aiops.md": 28,
       "docs/vendors/security-network-finops.md": 25
@@ -4000,13 +3996,13 @@
       "P2": 17
     },
     "unverified_field_counts": {
-      "status": 80,
+      "status": 79,
       "region": 99,
-      "licensing_pricing": 70,
-      "minimum_overage": 115,
+      "licensing_pricing": 69,
+      "minimum_overage": 114,
       "data_residency": 95,
-      "export_exit": 121,
-      "other": 44
+      "export_exit": 122,
+      "other": 42
     }
   },
   "field_definitions": {

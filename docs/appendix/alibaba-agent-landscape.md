@@ -36,7 +36,7 @@ content_status: "reviewed"
 | **Agent Sandbox**（ALI-03） | 执行隔离 | 安全隔离执行环境，提供代码执行、进程运行、文件操作、网络访问与状态管理；兼容 E2B 与 Kubernetes API | 运维 Agent 执行脚本/工具的安全沙箱；按官方版本验证兼容性 | official_doc / SRC-ALI-SANDBOX-001；SRC-ALI-SANDBOX-OVERVIEW-001；SRC-ALI-SANDBOX-BILLING-001；SRC-ALI-SANDBOX-REGIONS-001 |
 | **AgentBay**（ALI-05） | 执行隔离 | Browser、Computer、Code、Mobile 四类环境；SDK/MCP 接入；独立沙箱与数据隔离，支持数据持久化与状态连续性 | 需要操作 GUI 的运维 Agent；按会话隔离与权限策略验证 | official_doc / SRC-ALI-AGENTBAY-001；SRC-ALI-AGENTBAY-OVERVIEW-001；SRC-ALI-AGENTBAY-BILLING-001；SRC-ALI-AGENTBAY-ENDPOINTS-001 |
 | **AgentScope**（ALI-06） | 开源框架 | 项目 README 描述 Agent Service、TeamPipeline 委派与 ModelRouterMiddleware；voice/SOP 为 Experimental | 自建多 Agent；项目“production-ready”自述不是独立生产验证 | community / COM-AGENTSCOPE-001 |
-| **Qoder Cloud Agents**（ALI-15） | 托管运行时 | 能力与状态未核实 | 长任务/异步运维（场景建议） | 未核实 |
+| **Qoder Cloud Agents**（ALI-15） | 托管运行时 | 官方文档确认全托管 Agent 运行平台、API/SDK/MCP 接入、Session 隔离容器、环境销毁清数据；模型与沙箱运行消耗 Credits | 长任务/异步运维；按 Credits 与存储限免规则评估 | official_doc / SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001；SRC-QODER-CLOUDAGENTS-BILLING-001 |
 | **百炼 / Model Studio**（ALI-14） | 开发平台 | 官方文档确认模型服务与 Agent 安全默认/高级防护（身份签发、内容安全、供应链扫描、凭证隔离、会话治理、高级策略与风险审计） | 标准运维流程、知识库问答（场景建议） | official_doc / SRC-ALI-MODELSTUDIO-PRICING-001；SRC-ALI-AGENT-SECURITY-BILLING-001 |
 | **AgentLoop**（ALI-09） | 观测/评估 | 官方文档确认 Agent 观测、评估、实验、审计、记忆库/经验库与优化任务；按量计费与 7 区域清单齐全 | Trace、评测、持续优化 | official_doc / SRC-ALI-AGENTLOOP-BILLING-001；SRC-ALI-AGENTLOOP-REGIONS-001 |
 | **AgentTeams**（ALI-10） | 多 Agent 协作/治理 | 官方文档确认 AI Worker 统一管理、多模型/MCP、团队权限与监控；公测免费但 9 项依赖另计，已提供迁移至 AgentCore 指南 | 多 Agent 事故指挥、跨域协作；按迁移范围评估 | official_doc / SRC-ALI-AGENTTEAMS-OVERVIEW-001；SRC-ALI-AGENTTEAMS-BILLING-001；SRC-ALI-AGENTTEAMS-MIGRATE-001 |
@@ -45,7 +45,7 @@ content_status: "reviewed"
 | **STAROps**（ALI-16） | 运维平台 | 公开报道称其为全域智能运维平台；具体能力未核实 | 运维数据、流程、场景承载（候选方向） | public_report / PUB-ALI-SUMMIT-001 |
 | **Spring AI Alibaba**（ALI-08） | Java 框架 | 项目站点描述 Agent Framework、Graph、Studio、Admin | Java 生态的运维 Agent 集成 | community / COM-SPRING-AI-ALIBABA-001 |
 | **Qwen-Agent**（ALI-07） | Python 框架 | README 描述 instruction following、tool usage、planning、memory、Function Calling、MCP、RAG、Code Interpreter 等 | 快速构建 Qwen 生态 Agent；本地 Python executor 未沙箱化，仅限本地测试 | community / COM-QWEN-AGENT-001 |
-| **Qoder CN 家族**（ALI-18） | Agent 产品族 | 官方页面描述编码、办公、IDE/JetBrains/CLI 等形态与国内部署；QoderWork CN 有停运/迁移说明 | 研发/办公 Agent；完整导出退出未核实 | official_doc / SRC-ALI-QODER-CN-001；SRC-ALI-QODER-CN-BILLING-001；SRC-ALI-QODERWORK-CN-001 |
+| **Qoder CN 家族**（ALI-18） | Agent 产品族 | 官方页面描述编码、办公、IDE/JetBrains/CLI 等形态与国内部署；QoderWork CN 将于 2027-09-05 停运，桌面版可导入任务记录/技能/记忆 | 研发/办公 Agent；按产品线核验导出与迁移 | official_doc / SRC-ALI-QODER-CN-001；SRC-ALI-QODER-CN-BILLING-001；SRC-ALI-QODERWORK-CN-001 |
 
 ## 关于 AgentScope 与 Agent Runtime
 
@@ -81,7 +81,9 @@ content_status: "reviewed"
 | ALI-09 AgentLoop | 官方商业服务；按量付费 | 杭州/上海/北京/张家口/深圳/香港/新加坡 7 区域；创建后不可换地域 | AI 积分 0.01 元/积分；存储 0.00004 元/条/天；执行 0.001 元/次 | 新用户 31 天免费包：10000 积分、31000 条/天、2000 次，到期清零；用完后按量 | 未核实 | 未核实 |
 | ALI-10 AgentTeams | 公测免费；已提供迁移至 AgentCore 指南 | 杭州/北京/新加坡 | 产品公测免费；OSS/ACS/CMS/AI 网关/AI Registry/PrivateLink/SchedulerX3/ACS Sandbox/SLS 共 9 项依赖独立计费 | 最低消费/超额未核实 | 未核实 | 控制面资源可迁移；运行时数据/记忆/产物/历史会话与用量排除；完整退出未核实 |
 | ALI-11 AgentCore | 官方商业平台；按量付费 | 杭州/北京/上海/深圳/新加坡 | 上海 Compute CU 0.0000694 元、Gateway 0.0000015 元、Storage 0.00025 元；协作管控面 3 元/小时；互联网传输 0.8 元/GB；新加坡/香港价格更高 | 按量付费，无公开最低消费；协作管控面可选；CMS/PrivateLink/SchedulerX3 依赖另计 | 未核实 | AT→AC 控制面迁移；运行时数据/记忆/产物/历史排除；完整退出未核实 |
-| ALI-15–18 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| ALI-15 Qoder Cloud Agents | 官方商业服务；沙箱自 2026-08-10 起正式收费 | 未核实 | 个人空间 Credits 预付费；企业空间 SA 专用资源包；模型调用与沙箱 running 时长消耗 Credits，当前存储限时免费 | Credits 余额不足任务可能无法发起/继续；SA 可设上限；未设公开最低消费 | 未核实 | 环境销毁后数据清除；全量导出与合同退出未核实 |
+| ALI-16–17 STAROps / Agentic OS | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
+| ALI-18 Qoder CN 家族 | 官方在售；QoderWork CN 将于 2027-09-05 停运，其他产品不受影响 | 国内部署口径；Enterprise VPC 支持独立实例/存储与专有网络；未公布完整区域清单 | 个人 Pro 59 元/月、Pro+ 169、Ultra 559；Teams 99 元/席位·月、Enterprise 149、VPC 199；Credits 资源包另购 | Enterprise 10 席位起、VPC 50 席位起；资源包到期未用清零且不退款；SA 可按量后付费 | 官方称基于国内主流模型与国内部署；Enterprise VPC 含独立实例/存储、专有网络、访问控制与 IP 白名单 | QoderWork CN 桌面版可导入任务记录/技能/记忆；全量导出与合同退出未核实 |
 | ALI-14 百炼 / Model Studio | 官方文档；安全高级防护截至 2026-09 限时免费，正式计费前至少提前 1 个月通知 | 模型价格页列北京/新加坡/弗吉尼亚等条目；完整区域清单未核实 | Agent 安全高级防护正式计费后 ¥0.42/运行席位·小时 + 超额 ¥0.0015/Credit；默认防护免费 | 每席位每日独立 300 Credits、24 小时有效不结转；超额按实际用量 | 未核实 | 未核实 |
 
 ## 选型建议

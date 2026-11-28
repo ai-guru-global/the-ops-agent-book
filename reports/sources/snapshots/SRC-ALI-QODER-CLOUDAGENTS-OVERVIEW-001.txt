@@ -1,0 +1,14 @@
+Qoder Cloud Agents 概览（官方文档）
+URL: https://docs.qoder.com/zh/cloud-agents/overview
+Captured: 2026-11-28
+Method: webfetch-markdown excerpt
+
+逐字摘录：
+"Qoder Cloud Agents 是全托管的 AI Agent 运行平台。你无需自建 agent loop、管理工具执行沙箱或处理长连接——只需通过 API 定义 Agent、启动 Session，即可在云端运行复杂任务并实时接收结果。"
+接入方式：Plugin、Skill、MCP、Python/TypeScript/Go/Java SDK。
+核心概念：Agent（模型/系统提示词/工具集模板）、Environment（容器依赖与启动配置）、Session（一次任务执行）、Event（实时事件流）。
+工作流：定义 Agent → 配置 Environment → 启动 Session → 发消息并通过 SSE/轮询接收事件。
+认证：PAT 或 SAT（SA API Key 换取短期 Service Token）。
+场景：长时间异步任务、API 集成、批量处理、定时任务。
+安全 FAQ（逐字）："每个 Session 运行在隔离的容器沙箱中，Session 之间无法互相访问。环境销毁后数据清除。"
+注：本页未给出区域清单或数据驻留承诺。

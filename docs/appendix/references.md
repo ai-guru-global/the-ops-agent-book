@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 243 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 244 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -52,6 +52,7 @@ content_status: "reviewed"
 | SRC-ALI-AGENTTEAMS-OVERVIEW-001 | [AgentTeams 产品概述](https://help.aliyun.com/zh/agentteams/magic-console-product-overview) | official_doc / ALI-10 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-AGENTTEAMS-OVERVIEW-001.txt` |
 | SRC-ALI-CATALOG-001 | [阿里云 Agent 服务目录](https://agentcatalog.aliyun.com/) | official_doc / ALI-01 | 2026-11-12 | 待存 / 仅入口 |
 | SRC-ALI-MODELSTUDIO-PRICING-001 | [大模型服务平台百炼 Model Studio 模型价格](https://help.aliyun.com/zh/model-studio/model-pricing) | official_doc / ALI-14 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-MODELSTUDIO-PRICING-001.txt` |
+| SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001 | [Qoder Cloud Agents 概览](https://docs.qoder.com/zh/cloud-agents/overview) | official_doc / ALI-15 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001.txt` |
 | SRC-ALI-QODER-CN-001 | [Qoder CN 系列](https://help.aliyun.com/zh/lingma/) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODER-CN-001.txt` |
 | SRC-ALI-QODER-CN-BILLING-001 | [Qoder CN 计费说明](https://help.aliyun.com/zh/lingma/billing-description) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODER-CN-BILLING-001.txt` |
 | SRC-ALI-QODERWORK-CN-001 | [QoderWork CN 下载与迁移说明](https://qoder.com.cn/download) | official_doc / ALI-18 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QODERWORK-CN-001.txt` |
