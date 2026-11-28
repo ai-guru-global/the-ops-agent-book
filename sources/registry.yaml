@@ -2913,9 +2913,9 @@ sources:
   title: 千问办公简介
   url: https://www.alibabacloud.com/help/zh/qwenwork/qwenwork-intro
   type: official_doc
-  accessed_at: 2026-11-25
+  accessed_at: 2026-11-28
   review_by: 2027-02-22
-  notes: 官方文档支持 QwenWork Agent 工作流、文件/技能/连接器/定时任务、预览下载与订阅管理；价格、驻留和完整退出未核实。
+  notes: 官方文档支持 QwenWork Agent 工作流、文件/技能/连接器/定时任务、预览下载与订阅管理；价格、驻留和退出另见本组 QWENWORK 来源。
   claims:
     - EMB-ALI-01
   snapshot:
@@ -2923,6 +2923,62 @@ sources:
     sha256: 307fa25c3aa3eca4319f47cc3cfd3cf4c2a4e2c1b02197f24cf01a1f525cdd64
     captured_at: 2026-11-25
     method: html-to-text-or-rendered-text
+- source_id: SRC-ALI-QWENWORK-PRICING-PERSONAL-001
+  title: 千问办公个人版定价
+  url: https://qwenwork.cn/pricing?audience=individual&billing=monthly
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方定价页：免费版 0 元；基础版 28 元/月、标准版常规 98 元、高级版常规 198 元；月度积分 500/2000/4000，注册赠送 300 积分/90 天；连续包月可取消；大算力任务仍按积分结算，积分包单价未公开。
+  claims:
+  - EMB-ALI-01
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-QWENWORK-PRICING-PERSONAL-001.txt
+    sha256: 1a50ebdb0984a1dee7f827c018bf0cdeb930be9cf1cb291be9525948c59f05b2
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001
+  title: 千问办公企业版定价
+  url: https://qwenwork.cn/pricing?audience=enterprise&billing=monthly
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 官方企业定价：标准版 198 元/月/席；旗舰版 298 元/月/席、50 席起购；均含 2000 积分/月/席、100GB 存储、50 个网页；旗舰版含 VPC 网络部署、SSO、可信设备/网络、Hooks/敏感词/IM 管控；企业积分包有效期一年，单价未公开。
+  claims:
+  - EMB-ALI-01
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001.txt
+    sha256: a20f044639bb4db6e498ac5674a9c42b1e3c43e486c7cd357789322d99823478
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-QWENWORK-PRIVACY-001
+  title: 千问办公隐私政策
+  url: https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260709092132640/20260709092132640.html
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 2026-09-19 生效：境内收集产生的个人信息存中国境内，出境须履行法定程序；不用于模型训练；可删除对话/文件、注销账号、申请个人信息副本；注销不可逆，备份可能延迟删除；模型服务与第三方处理需另看实际配置。
+  claims:
+  - EMB-ALI-01
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-QWENWORK-PRIVACY-001.txt
+    sha256: cf59ec4cfc67903b9c912ad2dc6555047ca9810b5218aa6e72c018017eeec7a5
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
+- source_id: SRC-ALI-QWENWORK-TERMS-001
+  title: 千问办公服务协议
+  url: https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20260708175856831/20260708175856831.html
+  type: official_doc
+  accessed_at: '2026-11-28'
+  review_by: '2027-02-22'
+  notes: 2026-11-16 生效：套餐/积分到期清零、不退不延期；积分不足可停服；数据原则存中国境内但模型输入可传至模型环境；服务终止后无恢复/导出/保留义务；标准版公有云、旗舰版企业专属网络独立实例、客户环境部署版以订单为准。
+  claims:
+  - EMB-ALI-01
+  snapshot:
+    path: reports/sources/snapshots/SRC-ALI-QWENWORK-TERMS-001.txt
+    sha256: 41d2a22f11e5d6f9c2da4f68adb18934509ffe94acf43c6f2825f03db6478853
+    captured_at: '2026-11-28'
+    method: webfetch-markdown-excerpt
 - source_id: SRC-ALI-LINGYANG-AGENTONE-001
   title: Alibaba Cloud Lingyang AgentOne 发布
   url: https://www.alibabacloud.com/blog/602560

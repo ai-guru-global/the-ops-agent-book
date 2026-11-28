@@ -5,7 +5,7 @@
 - P1：116
 - P2：17
 - 已绑定至少一个来源：133
-- 未核实字段计数：606
+- 未核实字段计数：602
 
 本摘要由 `scripts/generate-claim-gap-summary.mjs` 从 [claim-gaps.json](../../sources/claim-gaps.json) 生成；字段计数按 claim 计，同一 claim 的同一字段只计一次。完整记录与 closure rule 以机器可读注册表为准。
 
@@ -15,10 +15,10 @@
 | --- | --- | ---: |
 | status | 产品/能力状态 | 76 |
 | region | 区域与可用性 | 97 |
-| licensing_pricing | 许可与计费单位 | 67 |
-| minimum_overage | 最低消费与超额 | 113 |
-| data_residency | 数据驻留与保留 | 94 |
-| export_exit | 导出、退出与删除 | 122 |
+| licensing_pricing | 许可与计费单位 | 66 |
+| minimum_overage | 最低消费与超额 | 112 |
+| data_residency | 数据驻留与保留 | 93 |
+| export_exit | 导出、退出与删除 | 121 |
 | other | 其他未核实字段 | 37 |
 
 ## 缺口最多的 25 个 claim

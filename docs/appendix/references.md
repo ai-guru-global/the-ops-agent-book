@@ -25,7 +25,7 @@ content_status: "reviewed"
 <!-- BEGIN GENERATED REFERENCES -->
 ## 注册表来源（自动生成）
 
-以下 253 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
+以下 257 条来源直接由 `sources/registry.yaml` 生成；URL、类型、claim、访问日与快照状态均不在本页手工维护。官方营销页只证明厂商宣称，不证明生产效果或采购就绪。
 
 ### 阿里 Agent 产品与生态
 
@@ -297,7 +297,11 @@ content_status: "reviewed"
 | source_id | 来源 | 类型 / claim | 访问日 | 快照 |
 | --- | --- | --- | --- | --- |
 | SRC-ALI-LINGYANG-AGENTONE-001 | [Alibaba Cloud Lingyang AgentOne 发布](https://www.alibabacloud.com/blog/602560) | official_release / EMB-ALI-01 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-LINGYANG-AGENTONE-001.txt` |
-| SRC-ALI-QWENWORK-INTRO-001 | [千问办公简介](https://www.alibabacloud.com/help/zh/qwenwork/qwenwork-intro) | official_doc / EMB-ALI-01 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-INTRO-001.txt` |
+| SRC-ALI-QWENWORK-INTRO-001 | [千问办公简介](https://www.alibabacloud.com/help/zh/qwenwork/qwenwork-intro) | official_doc / EMB-ALI-01 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-INTRO-001.txt` |
+| SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001 | [千问办公企业版定价](https://qwenwork.cn/pricing?audience=enterprise&billing=monthly) | official_doc / EMB-ALI-01 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001.txt` |
+| SRC-ALI-QWENWORK-PRICING-PERSONAL-001 | [千问办公个人版定价](https://qwenwork.cn/pricing?audience=individual&billing=monthly) | official_doc / EMB-ALI-01 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-PRICING-PERSONAL-001.txt` |
+| SRC-ALI-QWENWORK-PRIVACY-001 | [千问办公隐私政策](https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20260709092132640/20260709092132640.html) | official_doc / EMB-ALI-01 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-PRIVACY-001.txt` |
+| SRC-ALI-QWENWORK-TERMS-001 | [千问办公服务协议](https://terms.alicdn.com/legal-agreement/terms/b_end_product_protocol/20260708175856831/20260708175856831.html) | official_doc / EMB-ALI-01 | 2026-11-28 | 已存 `reports/sources/snapshots/SRC-ALI-QWENWORK-TERMS-001.txt` |
 | SRC-ATLASSIAN-ROVO-001 | [Meet Rovo: AI that knows your business](https://www.atlassian.com/software/artificial-intelligence) | official_doc / EMB-ENT-02 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ATLASSIAN-ROVO-001.txt` |
 | SRC-ATLASSIAN-ROVO-PRIVACY-001 | [Rovo data, privacy, and usage guidelines](https://support.atlassian.com/rovo/docs/rovo-data-privacy-and-usage-guidelines/) | official_doc / EMB-ENT-02 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-ATLASSIAN-ROVO-PRIVACY-001.txt` |
 | SRC-GOOGLE-WORKSPACE-GEMINI-001 | [Google Workspace 為各種企業開創 AI 輔助工作的未來](https://blog.google/intl/zh-tw/products/cloud/google-workspace-enables-future-of-ai-powered-work-for-every-business/) | official_release / EMB-GO-01 | 2026-11-25 | 已存 `reports/sources/snapshots/SRC-GOOGLE-WORKSPACE-GEMINI-001.txt` |

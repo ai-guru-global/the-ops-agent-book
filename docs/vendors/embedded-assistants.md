@@ -2,7 +2,7 @@
 title: 内嵌 Agent 助手
 description: 既有产品中的 Agent 助手矩阵：Microsoft、Google、AWS、Alibaba、ServiceNow、Salesforce、SAP、Oracle 与可观测厂商。
 owner: "Vendor Researcher"
-last_verified: "2026-11-25"
+last_verified: "2026-11-28"
 review_by: "2027-02-25"
 content_status: "reviewed"
 ---
@@ -11,7 +11,7 @@ content_status: "reviewed"
 
 > 大多数企业第一次用到的“运维 Agent”，不是独立产品，而是既有产品里的助手：Azure Copilot、Grafana Assistant、Datadog Bits。其他条目只有导航，不能据此认定已具备运维能力。
 >
-> 最后核实：**2026-11-25**；复核截止：**2027-02-22**。同一 claim 在多个页面复用时保持相同 `claim_id` 与 `source_id`。
+> 最后核实：**2026-11-28**；复核截止：**2027-02-22**。同一 claim 在多个页面复用时保持相同 `claim_id` 与 `source_id`。
 
 ::: diagram 图 41 · 内嵌助手与独立 Agent 边界 | synthetic/方法示意；两条路径并列而非演进，内嵌助手不借用原产品之外的权限，跨域需求显式转交；未核实、拒绝、失败与退出均不静默降级，本图不构成厂商能力证明。
 ```mermaid
@@ -126,7 +126,7 @@ flowchart TB
 | 官方 Agent 服务目录（ALI-01） | 官方目录入口存在；本轮未重新计数，历史数量不作为当前事实 | 数据库、ECS、OSS、安全、网络、运维等导航 | SRC-ALI-CATALOG-001 |
 | AgentRun（ALI-02） | Serverless Runtime、模型治理、Sandbox、MCP/Function Call、凭证与观测 | 承载自建运维 Agent；Computer/Mobile Use 为规划方向 | SRC-ALI-AGENTRUN-001 |
 | Qoder Cloud Agents（ALI-15） | 官方文档确认全托管 Agent 运行平台、API/SDK/MCP、Session 隔离与环境销毁清数据；Credits 计费 | 长任务/异步运维（场景建议） | SRC-QODER-CLOUDAGENTS-BILLING-001；SRC-ALI-QODER-CLOUDAGENTS-OVERVIEW-001 |
-| 千问办公 / AgentOne（EMB-ALI-01） | QwenWork 支持文件/技能/连接器/定时任务与交付物下载；Lingyang AgentOne 支持企业 Agent 开发与系统连接 | 办公/业务运营（场景建议） | SRC-ALI-QWENWORK-INTRO-001；SRC-ALI-LINGYANG-AGENTONE-001 |
+| 千问办公 / AgentOne（EMB-ALI-01） | QwenWork 支持文件/技能/连接器/定时任务与交付物下载，官方定价覆盖个人与企业套餐；隐私政策明确境内存储原则、不用于模型训练、注销删除与个人信息副本。Lingyang AgentOne 支持企业 Agent 开发与系统连接 | 办公/业务运营（场景建议） | SRC-ALI-QWENWORK-INTRO-001；SRC-ALI-QWENWORK-PRICING-PERSONAL-001；SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001；SRC-ALI-QWENWORK-PRIVACY-001；SRC-ALI-QWENWORK-TERMS-001；SRC-ALI-LINGYANG-AGENTONE-001 |
 
 ### 企业软件
 
@@ -172,7 +172,7 @@ flowchart TB
 | GC-SAP-01 SAP Joule | 官方产品页；完整 GA 未核实 | 客户数据中心选项；完整区域清单未核实 | 现有 SAP 云订阅可激活 Joule base；完整价格未核实 | 未核实 | 客户数据留在 SAP 租户；Joule 不存储客户数据；数据中心选项称 payload 不离开物理环境 | Deep Research 可导出通用格式；完整 Joule 导出/退出未核实 |
 | EMB-ENT-01 Workday Illuminate | 2025 发布说明称新 agents 2026 可用；当前 GA 未核实 | 未核实 | Flex Credits 包含于订阅、每年重置 | 未核实 | 未核实 | 未核实 |
 | EMB-ENT-02 Atlassian Rovo | 官方产品/文档在列 | 支持 data residency；具体区域未核实 | 未核实 | 未核实 | 权限同步；LLM 提供商不留存输入输出 | 断开连接器后 30 天删除索引内容；全量导出未核实 |
-| EMB-ALI-01 QwenWork / AgentOne | QwenWork 国际版完整流程；AgentOne 2025-09 发布 | QwenWork 国际版；AgentOne 区域未核实 | QwenWork 套餐/积分/订阅；价格未核实 | 未核实 | 未核实 | QwenWork 交付物可下载；完整退出未核实 |
+| EMB-ALI-01 QwenWork / AgentOne | QwenWork 官方商业套餐；AgentOne 2025-09 发布，当前 GA 范围以官方后续文档为准 | 中国站与国际版；具体区域清单未核实 | QwenWork 免费/基础 28/标准 98/高级 198 元/月；企业标准 198 元/席/月、旗舰 298 元/席/月；AgentOne 公开计费页无正文 | 企业旗舰 50 席起购；套餐积分到期清零；大算力任务按积分结算；积分包单价见下单页 | QwenWork 境内收集产生的个人信息存中国境内；模型输入可传至模型服务环境；第三方服务按各自规则 | 交付物可下载；可申请个人信息副本；注销后删除/匿名化且不可逆；服务终止后无导出/保留义务 |
 | GC-SN-01 ServiceNow Otto AI Agents | 新 Studio 指定补丁以上 GA；整体未核实 | 未核实 | Foundation/Advanced/Prime；Assists 按动作与工具档位消耗 | 年度重置；最低量/超额价格未核实 | ServiceNow 管理 Azure；区域/驻留未核实 | 评估 CSV、Set Inactive；solution 删除受限；完整导出/退出未核实 |
 | ALI-01/15 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 | 未核实 |
 | GC-OR-03 Fusion AI Agents | 价格表在售 SKU（2026-11-05）；26D 指南 G59779-07 | EPM 口径限 OC1/OC2/OC3/OC4/OC19/OC29/OC42 realm；全产品区域清单未核实 | $150/Named User/月或 $5/Employee/月；AI Units $1,000/10 万；Agentic Applications $500,000/年 | 最低 50 Named User 或 500 Employee；AI Units 耗尽须续购或停用，期末未用作废 | 未核实 | 应用 JSON/工作流 ZIP 迁移，导入后须发布；全量数据导出与退出未核实 |

@@ -1486,14 +1486,14 @@
       "closure_rule": "Close each field only with a citable official source and archived snapshot; unsupported fields remain unknown.",
       "source_ids": [
         "SRC-ALI-QWENWORK-INTRO-001",
+        "SRC-ALI-QWENWORK-PRICING-PERSONAL-001",
+        "SRC-ALI-QWENWORK-PRICING-ENTERPRISE-001",
+        "SRC-ALI-QWENWORK-PRIVACY-001",
+        "SRC-ALI-QWENWORK-TERMS-001",
         "SRC-ALI-LINGYANG-AGENTONE-001"
       ],
       "last_evidence_update": "2026-11-26",
       "unverified_fields": [
-        "data_residency",
-        "export_exit",
-        "licensing_pricing",
-        "minimum_overage",
         "region"
       ]
     },
@@ -3993,10 +3993,10 @@
     "unverified_field_counts": {
       "status": 76,
       "region": 97,
-      "licensing_pricing": 67,
-      "minimum_overage": 113,
-      "data_residency": 94,
-      "export_exit": 122,
+      "licensing_pricing": 66,
+      "minimum_overage": 112,
+      "data_residency": 93,
+      "export_exit": 121,
       "other": 37
     }
   },
